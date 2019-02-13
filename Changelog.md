@@ -1,0 +1,2 @@
+# nRF Connect SDK Changelog
+

@@ -7,5 +7,17 @@ This page contains a log of changes that have been merged into the master branch
 - nRF91: The previous `nrf9160_pca10090` is split into two boards, one for the secure (nrf9160_pca10090s) and one for the non-secure (nrf9160_pca10090ns) image. They both reside in the same board folder.
 - nRF91: Deprecated the `nrf91` branch in https://github.com/NordicPlayground/fw-nrfconnect-zephyr in favor of `master`, which now supports the nRF9160 IC
 
-# nRF Connect SDK v0.3.0
+## Documentation updates
+- [Bluetooth connection context](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/bluetooth/conn_ctx.html#bt-conn-ctx-readme) (added)
+- [DK Button and LED library](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/dk_buttons_and_leds.html#dk-buttons-and-leds-readme) (added)
+- [nRF9160: Asset Tracker](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/applications/asset_tracker/README.html#asset-tracker) (updated)
+- [Bluetooth: Peripheral HIDS mouse](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/bluetooth/peripheral_hids_mouse/README.html#peripheral-hids-mouse) (updated)
+- [Bluetooth: Peripheral HIDS keyboard](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/bluetooth/peripheral_hids_keyboard/README.html#peripheral-hids-keyboard) (added)
+- [Getting started](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/gs_installing.html) (updated for west)
+- [nRF9160: Simple MQTT](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/nrf9160/mqtt_simple/README.html) (added)
+- [NFC: Text Record](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/nfc/record_text/README.html) and [NFC: Writable NDEF Message](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/nfc/writable_ndef_msg/README.html) (added)
+- [NFC NDEF libraries](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/nfc/ndef/nfc.html) (added)
 
+
+# nRF Connect SDK v0.3.0
+See https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/doc/release-notes-0.3.0.html

@@ -2,6 +2,7 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+- samples: Added CoAP Client sample for nRF9160
 - boards: `nrf52_pca63519` board files are removed
 - west: Introduced the use of west in order to manage the nRF Connect SDK repositories
 - nRF91: The previous `nrf9160_pca10090` is split into two boards, one for the secure (nrf9160_pca10090s) and one for the non-secure (nrf9160_pca10090ns) image. They both reside in the same board folder.

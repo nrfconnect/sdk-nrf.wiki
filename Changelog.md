@@ -18,6 +18,7 @@ This page contains a log of changes that have been merged into the master branch
 - [nRF9160: Simple MQTT](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/nrf9160/mqtt_simple/README.html) (added)
 - [NFC: Text Record](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/nfc/record_text/README.html) and [NFC: Writable NDEF Message](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/nfc/writable_ndef_msg/README.html) (added)
 - [NFC NDEF libraries](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/nfc/ndef/nfc.html) (added)
+- [nRF9160: nRF CoAP Client sample](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples.html) (added)
 
 
 # nRF Connect SDK v0.3.0

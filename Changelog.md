@@ -20,6 +20,7 @@ This page contains a log of changes that have been merged into the master branch
 - [NFC NDEF libraries](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/nfc/ndef/nfc.html) (added)
 - [nRF9160: nRF CoAP Client sample](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/nrf9160/coap_client/README.html) (added)
 - [Bluetooth: Central HIDS](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/bluetooth/central_hids/README.html) (updated)
+- [Event Manager](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/event_manager/README.html) sample (added)
 
 
 # nRF Connect SDK v0.3.0

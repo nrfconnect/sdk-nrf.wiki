@@ -21,6 +21,7 @@ This page contains a log of changes that have been merged into the master branch
 - [nRF9160: nRF CoAP Client sample](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/nrf9160/coap_client/README.html) (added)
 - [Bluetooth: Central HIDS](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/bluetooth/central_hids/README.html) (updated)
 - [Event Manager](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/event_manager/README.html) sample (added)
+- [AT command parser](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/at_cmd_parser.html), [AT parameters](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/at_params.html), and [Modem information](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/modem_info.html) (added)
 
 
 # nRF Connect SDK v0.3.0

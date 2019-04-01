@@ -24,6 +24,7 @@ This page contains a log of changes that have been merged into the master branch
 - [AT command parser](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/at_cmd_parser.html), [AT parameters](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/at_params.html), and [Modem information](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/modem_info.html) (added)
 - [Download client](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/download_client.html) (added)
 - [NFC Reader ST25R3911B](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/drivers/st25r3911b_nfc.html#st25r3911b-nfc-readme) and [NFC Tag Reader sample](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/nfc/tag_reader/README.html) (added)
+- [Profiler library](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/profiler.html#profiler) and [Profiler sample](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/profiler/README.html) (added)
 
 
 # nRF Connect SDK v0.3.0

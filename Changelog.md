@@ -28,6 +28,9 @@ This page contains a log of changes that have been merged into the master branch
 - [Testing with Unity and CMock](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/ug_unity_testing.html) (added)
 - [GATT DFU SMP Service Client](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/bluetooth/services/dfu_smp_c.html#dfu-smp-c-readme) and [Central DFU SMP sample](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/bluetooth/central_dfu_smp/README.html) (added)
 - [nRF9160: HTTP application update sample](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/nrf9160/http_application_update/README.html) (added)
+- [LED Button Service (LBS)](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/bluetooth/services/lbs.html) (added)
+- [Building and programming a sample application](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/gs_programming.html) (updated)
+- [Modifying a sample application](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/gs_modifying.html) (added)
 
 # nRF Connect SDK v0.3.0
 See https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/doc/release-notes-0.3.0.html

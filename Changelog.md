@@ -2,15 +2,16 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
-## Documentation updates
-
-* [GATT Battery Service (BAS) Client](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/bluetooth/services/bas_c.html) and [Bluetooth: Central BAS](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/bluetooth/central_bas/README.html)
-
 ## Partition Manager updates
 
 * [Static configuration](http://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/ug_partition_manager.html#static-configuration)
-
 * [Hex file merging](http://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/ug_partition_manager.html#generated-output-and-usage)
+
+## Documentation updates
+
+* [Nordic UART Service (NUS) shell transport library](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/shell/shell_bt_nus.html), [Bluetooth: NUS shell transport sample](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/bluetooth/shell_bt_nus/README.html), and [BLE Console](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/scripts/shell/ble_console/README.html#) (added)
+* [GATT Battery Service (BAS) Client](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/bluetooth/services/bas_c.html) and [Bluetooth: Central BAS](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/samples/bluetooth/central_bas/README.html) (added)
+
 
 # nRF Connect SDK v0.4.0
 See https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/doc/release-notes-0.4.0.html

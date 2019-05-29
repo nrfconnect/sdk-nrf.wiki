@@ -4,8 +4,8 @@ This page contains a log of changes that have been merged into the master branch
 
 ## Partition Manager updates
 
-* [Static configuration](http://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/ug_partition_manager.html#static-configuration)
-* [Hex file merging](http://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/ug_partition_manager.html#generated-output-and-usage)
+* [Static configuration](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/scripts/partition_manager/partition_manager.html#static-configuration)
+* [Hex file merging](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/scripts/partition_manager/partition_manager.html#hex-files)
 
 ## Documentation updates
 

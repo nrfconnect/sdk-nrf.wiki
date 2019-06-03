@@ -3,7 +3,7 @@ This page contains a log of changes that have been merged into the master branch
 # `master` branch
 
 ## Secure Partition Manager (SPM)
-* PWM0-3 added as non-secure by default
+* PWM0-3 added as non-secure
 
 ## Partition Manager updates
 

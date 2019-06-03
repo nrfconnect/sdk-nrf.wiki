@@ -5,6 +5,10 @@ This page contains a log of changes that have been merged into the master branch
 ## Secure Partition Manager (SPM)
 * PWM0-3 added as non-secure
 
+## BSD library
+* Introduced a new header `bsdlib.h` to be used by the application to initialize and shutdown the library.
+* Library initialization during system initialization (`SYS_INIT`) is now optional, and controlled via `Kconfig`.
+
 ## Partition Manager updates
 
 * [Static configuration](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/scripts/partition_manager/partition_manager.html#static-configuration)

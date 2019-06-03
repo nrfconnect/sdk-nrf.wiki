@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## Secure Partition Manager (SPM)
+* PWM0-3 added as non-secure by default
+
 ## Partition Manager updates
 
 * [Static configuration](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/scripts/partition_manager/partition_manager.html#static-configuration)

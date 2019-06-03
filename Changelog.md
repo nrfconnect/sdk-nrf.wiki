@@ -7,7 +7,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## BSD library
 * Introduced a new header `bsdlib.h` to be used by the application to initialize and shutdown the library.
-* Library initialization during system initialization (`SYS_INIT`) is now optional, and controlled via `Kconfig`.
+* Library initialization during system initialization (`SYS_INIT`) is now optional, and controlled via `Kconfig`. The default behavior is unchanged.
 
 ## Partition Manager updates
 

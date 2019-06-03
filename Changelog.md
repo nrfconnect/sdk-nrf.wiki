@@ -2,6 +2,8 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## PMW3360 driver
+
 ## Secure Partition Manager (SPM)
 * PWM0-3 added as non-secure
 

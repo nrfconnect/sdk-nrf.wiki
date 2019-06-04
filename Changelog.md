@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (New) AWS Jobs Library
+Added library which facilitates communication with the AWS IoT Jobs service.
+
 ## CoAP
 nRF Connect SDK now uses upstream CoAP implementation. The `mqtt_simple` sample was rewritten to use the upstream library, and the downstream CoAP was removed.
 

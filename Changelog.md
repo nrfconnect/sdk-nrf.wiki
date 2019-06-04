@@ -5,8 +5,7 @@ This page contains a log of changes that have been merged into the master branch
 ## CoAP
 nRF Connect SDK now uses upstream CoAP implementation. The `mqtt_simple` sample was rewritten to use the upstream library, and the downstream CoAP was removed.
 
-## 
-nrf_desktop application
+## nrf_desktop application
 The nrf_desktop reference implementation is now in `applications/` and not in `samples/`
 
 ## http_application_update sample

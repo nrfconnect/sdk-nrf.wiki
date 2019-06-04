@@ -1,15 +1,26 @@
 This page contains a log of changes that have been merged into the master branch since the last release, in reverse chronological order (latest changes first).
 
 # `master` branch
+## Samples
 
-## PMW3360 driver
+### HTTP Application Update
+Updated to use [fota_download](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/net/fota_download.html) library to download and install the update.
 
-## Secure Partition Manager (SPM)
-* PWM0-3 added as non-secure
+## Libraries
 
-## BSD library
+### (New) FOTA Download library
+Added [library](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/net/fota_download.html) handling Firmware Over The Air (FOTA) downloads.
+
+### BSD library
 * Introduced a new header `bsdlib.h` to be used by the application to initialize and shutdown the library.
 * Library initialization during system initialization (`SYS_INIT`) is now optional, and controlled via `Kconfig`. The default behavior is unchanged.
+
+### Secure Partition Manager (SPM) library
+* PWM0-3 added as non-secure
+
+## Drivers
+
+### PMW3360 driver
 
 ## Partition Manager updates
 

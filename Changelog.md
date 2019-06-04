@@ -1,6 +1,11 @@
 This page contains a log of changes that have been merged into the master branch since the last release, in reverse chronological order (latest changes first).
 
 # `master` branch
+
+## Applications
+### nrf_desktop
+The nrf_desktop reference implementation is now in `applications/` and not in `samples/`
+
 ## Samples
 
 ### HTTP Application Update

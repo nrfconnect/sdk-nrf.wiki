@@ -5,6 +5,15 @@ This page contains a log of changes that have been merged into the master branch
 ## (New) AWS Jobs Library
 Added library which facilitates communication with the AWS IoT Jobs service.
 
+## Non-Secure callable support in Secure Partition Manager (SPM) library 
+* A secure_services module is made available over secure entry functions. This means:
+  * secure_services.c resides in secure firmware (SPM)
+  * secure_services.h declares functions that can be called from non-secure firmware.
+* SPM now exposes secure entry functions by default.
+* Added reboot as secure service. 
+The reboot secure service will be called when the non-secure firmware calls sys_reboot()
+
+
 ## CoAP
 nRF Connect SDK now uses upstream CoAP implementation. The `mqtt_simple` sample was rewritten to use the upstream library, and the downstream CoAP was removed.
 

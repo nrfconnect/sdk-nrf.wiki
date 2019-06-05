@@ -2,7 +2,13 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
-## (New) AWS Jobs Library
+## Secure Partition Manager (SPM) library
+Added random number secure service, providing access to the RNG hardware from the non-secure firmware.
+
+## (New) secure_services sample
+Demonstrates using the reboot and random number services.
+
+## (New) aws_jobs library
 Added library which facilitates communication with the AWS IoT Jobs service.
 
 ## Non-Secure callable support in Secure Partition Manager (SPM) library 

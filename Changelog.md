@@ -8,6 +8,9 @@ Added random number secure service, providing access to the RNG hardware from th
 ## (New) secure_services sample
 Demonstrates using the reboot and random number services.
 
+## Asset tracker sample
+The orientation detector now supports interrupt handling.
+
 ## (New) aws_jobs library
 Added library which facilitates communication with the AWS IoT Jobs service.
 

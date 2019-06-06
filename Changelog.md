@@ -43,6 +43,7 @@ Added [library](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/
 ## BSD library
 * Introduced a new header `bsdlib.h` to be used by the application to initialize and shutdown the library.
 * Library initialization during system initialization (`SYS_INIT`) is now optional, and controlled via `Kconfig`. The default behavior is unchanged.
+* Updated bsdlib to version 0.3.1
 
 ## Partition Manager updates
 

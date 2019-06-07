@@ -30,8 +30,8 @@ The reboot secure service will be called when the non-secure firmware calls sys_
 nRF Connect SDK now uses upstream CoAP implementation. The `mqtt_simple` sample was rewritten to use the upstream library, and the downstream CoAP was removed.
 
 ## nrf_desktop application
-The nrf_desktop reference implementation is now in `applications/` and not in `samples/`
-The nrf_desktop configuration channel now allows data to be exchanged between device and host in both directions.
+* The nrf_desktop reference implementation is now in `applications/` and not in `samples/`
+* The nrf_desktop configuration channel now allows data to be exchanged between device and host in both directions.
 
 ## http_application_update sample
 Updated to use [fota_download](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/include/net/fota_download.html) library to download and install the update.

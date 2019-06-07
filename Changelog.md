@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) AT Command interface driver
+Added AT Command interface that facilitates handling of AT Commands by multiple modules.
+
 ## Secure Partition Manager (SPM) library
 Added random number secure service, providing access to the RNG hardware from the non-secure firmware.
 

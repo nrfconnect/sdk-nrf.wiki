@@ -25,6 +25,11 @@ Added library which facilitates communication with the AWS IoT Jobs service.
 * Added reboot as secure service. 
 The reboot secure service will be called when the non-secure firmware calls sys_reboot()
 
+## Download client
+* Added IPv6 support, with fallback to IPv4.
+* Added HTTPS support. The application must provision the TLS security credentials.
+* Several improvements to buffer handling and network code.
+* Library now runs in a separate thread.
 
 ## CoAP
 nRF Connect SDK now uses upstream CoAP implementation. The `mqtt_simple` sample was rewritten to use the upstream library, and the downstream CoAP was removed.

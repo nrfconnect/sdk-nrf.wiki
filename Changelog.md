@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) aws_fota library and sample
+Added aws_fota library and sample which allows to perform Over-The-Air firmware update using AWS IoT Jobs service.
+
 ## (new) AT Command interface driver
 Added AT Command interface that facilitates handling of AT Commands by multiple modules.
 

@@ -62,6 +62,10 @@ Added [library](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/
 * [Static configuration](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/scripts/partition_manager/partition_manager.html#static-configuration)
 * [Hex file merging](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/scripts/partition_manager/partition_manager.html#hex-files)
 
+## nRF BLE Controller
+
+Added support for the nRF BLE controller 0.2.0-prealpha. Includes drivers to access HCI, flash, clock control and entropy hardware.
+
 ## Documentation updates
 
 * [Multi-image builds](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/ug_multi_image.html) (added) and [Partition Manager](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/scripts/partition_manager/partition_manager.html#partition-manager) (updated)

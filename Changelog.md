@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## Enhanced ShockBurst
+- Added support for nRF52811.
+
+
 ## nRF BLE Controller
 Added a Kconfig option `BLECTRL_MEMPOOL_SIZE` for configuring the static memory pool reserved for the BLE controller.
 The reserved size has also been reduced from 24576 bytes to 13104 bytes.

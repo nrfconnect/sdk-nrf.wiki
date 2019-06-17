@@ -2,6 +2,19 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## modem_info library
+* Architecture reworked to support a parameter storage module.
+* Available data increased. Known bug issues removed.
+
+## Asset tracker application
+* Switched to use the generic Cloud API
+* Added User Interface module to the application, to facilitate the use of buttons, leds, buzzer and NMOS transistors.
+
+## (new) Generic cloud API
+Introduced a generic cloud API for the applications, with an implementation for the nRFCloud.
+
+# nRF Connect SDK v1.0.0
+
 ## Enhanced ShockBurst
 - Added support for nRF52811.
 

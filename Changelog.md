@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## nrf9160_pca20035 board
+* Removed support for earlier hardware versions of nrf52840_pca20035 and nrf9160_pca20035. From now on, only the latest hardware version is supported.
+* Removed configurations specific to the deprecated board versions from the asset_tracker application.
+
 ## adp536x driver:
 * Added buck discharge resistor configuration.
 

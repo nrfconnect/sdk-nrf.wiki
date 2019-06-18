@@ -21,15 +21,14 @@ This page contains a log of changes that have been merged into the master branch
 ## (new) Generic cloud API
 Introduced a generic cloud API for the applications, with an implementation for the nRFCloud.
 
+## nRF BLE Controller
+Added a Kconfig option `BLECTRL_MEMPOOL_SIZE` for configuring the static memory pool reserved for the BLE controller.
+The reserved size has also been reduced from 24576 bytes to 13104 bytes.
+
 # nRF Connect SDK v1.0.0
 
 ## Enhanced ShockBurst
 - Added support for nRF52811.
-
-
-## nRF BLE Controller
-Added a Kconfig option `BLECTRL_MEMPOOL_SIZE` for configuring the static memory pool reserved for the BLE controller.
-The reserved size has also been reduced from 24576 bytes to 13104 bytes.
 
 ## (new) aws_fota library and sample
 Added aws_fota library and sample which allows to perform Over-The-Air firmware update using AWS IoT Jobs service.

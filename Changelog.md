@@ -93,6 +93,9 @@ Added [library](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/
 ## nRF BLE Controller
 Added support for the nRF BLE controller 0.2.0-prealpha. Includes drivers to access HCI, flash, clock control and entropy hardware.
 
+## Crypto
+Added [nrf_cc310_mbedcrypto](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrfxlib/crypto/nrf_cc310_mbedcrypto/CHANGELOG.html) library v0.8.0 (experimental release) to do hardware-accelerated cryptography using Arm CryptoCell CC310 in select architectures
+
 ## Documentation updates
 
 * [Multi-image builds](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/ug_multi_image.html) (added) and [Partition Manager](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/scripts/partition_manager/partition_manager.html#partition-manager) (updated)

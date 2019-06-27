@@ -2,6 +2,12 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## PAW3212 driver 
+
+## Added nrf52810_pca20045 board
+
+## Added nrf52_pca20044 board
+
 ## AT Command driver
 * Added option to initialize the driver manually.
 

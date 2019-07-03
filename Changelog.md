@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## bsdlib
+- bsdlib_init() now returns the value of bsd_init(), instead of (only) zero.
+- Untranslated errnos set by bsdlib are now overriden with a magic word (0xBAADBAAD), instead of EINVAL, and a log message is printed. If ASSERTs are enabled, the application will assert.
+
 ## (new) PAW3212 driver 
 
 ## (new) nrf52810_pca20045 board

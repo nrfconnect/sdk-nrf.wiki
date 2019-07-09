@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## download_client
+- Added support to specify an access point name for the packet data network.
+
 ## bsdlib
 - bsdlib_init() now returns the value of bsd_init(), instead of (only) zero.
 - Untranslated errnos set by bsdlib are now overriden with a magic word (0xBAADBAAD), instead of EINVAL, and a log message is printed. If ASSERTs are enabled, the application will assert.

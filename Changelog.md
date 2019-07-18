@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## dk_buttons_and_leds
+- Added support for boards with LED/Button pins on different GPIO Ports.
+
 ## download_client
 - Added support to specify an access point name for the packet data network.
 - Header moved under `/net` from root include folder.

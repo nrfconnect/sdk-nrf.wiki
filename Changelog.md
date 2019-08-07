@@ -2,6 +2,12 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) NFC Type 2 Tag parser
+- Added the NFC Type 2 Tag parser.
+- Extended the `tag_reader` sample with parsing and printing of the Type 2 Tag content, including NDEF messages.
+
+## (new) NDEF message and record parser
+
 ## dk_buttons_and_leds
 - Added support for boards with LED/Button pins on different GPIO Ports.
 

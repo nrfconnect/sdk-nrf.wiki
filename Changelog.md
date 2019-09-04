@@ -2,6 +2,14 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## lte_link_control changes:
+- added PLMN lock option, default false
+- added PDN connection authentication option, default false
+- new modem modes without GPS (LTE-M or NB-IoT only)
+- other minor improvements/fixes
+
+## (new) lwm2m_client sample
+
 ## (new) NFC Type 2 Tag parser
 - Added the NFC Type 2 Tag parser.
 - Extended the `tag_reader` sample with parsing and printing of the Type 2 Tag content, including NDEF messages.

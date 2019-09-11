@@ -46,6 +46,7 @@ This page contains a log of changes that have been merged into the master branch
 ## modem_info library
 * Architecture reworked to support a parameter storage module.
 * Available data increased. Known bug issues removed.
+* Extend modem_info with IMEI and IMSI
 
 ## Asset tracker application
 * Switched to use the generic Cloud API.

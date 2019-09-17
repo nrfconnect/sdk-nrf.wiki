@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## added thing91/usb_uart_bridge
+- added the usb_uart_bridge for thingy91 to bridge USB and UART comms.
+
 ## aws_fota library
 - implemented fetching of AWS jobs. This allows for a device to be updated without having to be online at the time the update is created.
 

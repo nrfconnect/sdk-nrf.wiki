@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## aws_fota library
+- implemented fetching of AWS jobs. This allows for a device to be updated without having to be online at the time the update is created.
+
 ## liblwm2m_carrier
 - added LwM2M carrier library with Verizon Wireless network support
 

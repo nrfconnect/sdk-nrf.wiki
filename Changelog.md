@@ -15,6 +15,7 @@ This page contains a log of changes that have been merged into the master branch
 - added PLMN lock option, default false
 - added PDN connection authentication option, default false
 - new modem modes without GPS (LTE-M or NB-IoT only)
+- added network fallback mode
 - other minor improvements/fixes
 
 ## (new) lwm2m_client sample

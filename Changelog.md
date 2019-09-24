@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## at_cmd_parser library
+- The library has undergone serious refactoring.
+
 ## added thing91/usb_uart_bridge
 - added the usb_uart_bridge for thingy91 to bridge USB and UART comms.
 

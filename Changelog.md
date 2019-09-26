@@ -13,6 +13,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## liblwm2m_carrier
 - added LwM2M carrier library with Verizon Wireless network support
+- Added lwm2m_carrier sample
 
 ## lte_link_control changes:
 - added PLMN lock option, default false

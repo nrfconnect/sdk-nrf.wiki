@@ -36,6 +36,7 @@ This page contains a log of changes that have been merged into the master branch
 ## download_client
 - Added support to specify an access point name for the packet data network.
 - Header moved under `/net` from root include folder.
+- A `DOWNLOAD_CLIENT_EVT_ERROR` is now reported when unable to parse the HTTP header, with error reason `EBADMSG`.
 
 ## bsdlib
 - bsdlib_init() now returns the value of bsd_init(), instead of (only) zero.

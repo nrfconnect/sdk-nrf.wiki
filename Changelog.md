@@ -21,6 +21,7 @@ This page contains a log of changes that have been merged into the master branch
 - new modem modes without GPS (LTE-M or NB-IoT only)
 - added network fallback mode
 - other minor improvements/fixes
+- added function to get the periodic TAU and active time settings from the current network registration status
 
 ## (new) lwm2m_client sample
 

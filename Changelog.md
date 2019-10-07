@@ -46,6 +46,7 @@ This page contains a log of changes that have been merged into the master branch
 - Untranslated errnos set by bsdlib are now overriden with a magic word (0xBAADBAAD), instead of EINVAL, and a log message is printed. If ASSERTs are enabled, the application will assert.
 - DFU socket is now available through the socket offloading mechanism.
 - PDN socket option translation for in the socket offloading.
+- Added offloading of local sockets.
 
 ## (new) PAW3212 driver 
 

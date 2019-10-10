@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## at_host
+- now uses a dedicated workqueue instead of the system workqueue
+- miscellaneous fixes and improvements
+
 ## at_cmd_parser library
 - The library has undergone serious refactoring.
 

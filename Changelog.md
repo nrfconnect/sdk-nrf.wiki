@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## nrf_cloud library
+- adopt to the new device shadow format
+
 ## at_host
 - now uses a dedicated workqueue instead of the system workqueue
 - miscellaneous fixes and improvements
@@ -74,7 +77,8 @@ This page contains a log of changes that have been merged into the master branch
 ## modem_info library
 * Architecture reworked to support a parameter storage module.
 * Available data increased. Known bug issues removed.
-* Extend modem_info with IMEI and IMSI
+* Extend modem_info with IMEI and IMSI.
+* Modem info is now added as JSON object instead of strings.
 
 ## Asset tracker application
 * Switched to use the generic Cloud API.

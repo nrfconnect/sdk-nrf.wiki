@@ -57,6 +57,7 @@ This page contains a log of changes that have been merged into the master branch
 - DFU socket is now available through the socket offloading mechanism.
 - PDN socket option translation for in the socket offloading.
 - Added offloading of local sockets.
+- Samples that use bsdlib now make use of `CONFIG_NET_NATIVE=n` option to save RAM/ROM.
 
 ## (new) PAW3212 driver 
 

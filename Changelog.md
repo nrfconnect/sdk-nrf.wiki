@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## spm library
+- added new non-secure-callable function `spm_firmware_info`
+
 ## nrf_cloud library
 - adopt to the new device shadow format
 

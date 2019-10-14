@@ -38,6 +38,9 @@ This page contains a log of changes that have been merged into the master branch
 - added function to get current network registration status (not registered, roaming, registered home network)
 - added function to get and set system mode (LTE-M, NB-IoT and GPS)
 
+## (new) nRF9160 GPS driver
+- Update asset_tracker to use the new driver.
+
 ## (new) lwm2m_client sample
 
 ## (new) NFC Type 2 Tag parser

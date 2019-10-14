@@ -2,7 +2,7 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
-## Add flash_patch driver
+## flash_patch driver
 - Add flash_patch "driver". When included, the driver writes to UICR to disable flash patch functionality during the first boot of the image.
 
 ## fw_metadata library

@@ -94,7 +94,7 @@ This page contains a log of changes that have been merged into the master branch
 Introduced a generic cloud API for the applications, with an implementation for the nRFCloud.
 
 ## nRF BLE Controller
-* Updated to v0.3.0-2.prealph
+* Updated to v0.3.0-2.prealpha
 * Improved default static memory pool allocation.
 The controller now determines its static memory pool size based on the maximum Link Layer packet length.
 This is determined by:

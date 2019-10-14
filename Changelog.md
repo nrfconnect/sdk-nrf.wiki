@@ -94,8 +94,16 @@ This page contains a log of changes that have been merged into the master branch
 Introduced a generic cloud API for the applications, with an implementation for the nRFCloud.
 
 ## nRF BLE Controller
-Added a Kconfig option `BLECTRL_MEMPOOL_SIZE` for configuring the static memory pool reserved for the BLE controller.
-The reserved size has also been reduced from 24576 bytes to 13104 bytes.
+* Updated to v0.3.0-2.prealph
+* Improved default static memory pool allocation.
+The controller now determines its static memory pool size based on the maximum Link Layer packet length.
+This is determined by:
+  * The Kconfig macro BT_CTLR_DATA_LENGTH_MAX if BT_CTLR_DATA_LENGTH_MAX is defined.
+  * Else, the minimum packet length which is 27B
+The memory pool is large enough to facilitate one master and one slave link.
+
+* Added support for connection intervals less than the standard minimum of 7.5 ms. Note that this a proprietary feature that is not BLE compliant.
+This proprietary feature is named 'Low Latency Packet Mode (LLPM)'.
 
 # nRF Connect SDK v1.0.0
 

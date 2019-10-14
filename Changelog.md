@@ -2,6 +2,17 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## Add flash_patch driver
+- Add flash_patch "driver". When included, the driver writes to UICR to disable flash patch functionality during the first boot of the image.
+
+## fw_metadata library
+- Allow the firmware info struct to be placed at one of three offsets (0x200, 0x400, 0x800). Search all these offsets when looking for firmware info. Change default to 0x200.
+
+## bootloader library (immutable bootloader)
+- Refactor boot validation code.
+- Move provision page next to code (instead of end of flash)
+- Remove custom startup and debug code.
+
 ## spm library
 - added new non-secure-callable function `spm_firmware_info`
 

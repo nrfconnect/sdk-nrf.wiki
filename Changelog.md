@@ -97,6 +97,7 @@ This page contains a log of changes that have been merged into the master branch
 * Available data increased. Known bug issues removed.
 * Extend modem_info with IMEI and IMSI.
 * Modem info is now added as JSON object instead of strings.
+* Extend modem_info with date and time information.
 
 ## Asset tracker application
 * Switched to use the generic Cloud API.

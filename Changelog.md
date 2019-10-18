@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## fw_metadata library
+- fw_metadata was renamed to fw_info.
+- Most functions, macros etc. have changed name as a result.
+
 ## flash_patch driver
 - Add flash_patch "driver". When included, the driver writes to UICR to disable flash patch functionality during the first boot of the image.
 

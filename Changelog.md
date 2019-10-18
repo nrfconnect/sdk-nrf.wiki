@@ -2,9 +2,14 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## bootloader library (immutable bootloader)
+- Created a `bl_validate_firmware()` function, available to be called from subsequent boot steps, which can be used to ensure that a received upgrade will be accepted by the immutable bootloader.
+- Refactored bl_crypto_client into bl_client.
+
 ## fw_metadata library
 - fw_metadata was renamed to fw_info.
 - Most functions, macros etc. have changed name as a result.
+- Added documentation.
 
 ## flash_patch driver
 - Add flash_patch "driver". When included, the driver writes to UICR to disable flash patch functionality during the first boot of the image.

@@ -113,6 +113,7 @@ This page contains a log of changes that have been merged into the master branch
 * Added User Interface module to the application, to facilitate the use of buttons, leds, buzzer and NMOS transistors.
 * Added cloud command decoder module which parses incoming json strings.
 * Added an application reboot in case MQTT CONNACK is missing from the nRF Cloud server.
+* Fixes a bug, where invalid RSRP values (not known / not detectable) were sent to the cloud.
 
 ## (new) Generic cloud API
 Introduced a generic cloud API for the applications, with an implementation for the nRFCloud.

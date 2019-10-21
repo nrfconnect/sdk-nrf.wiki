@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## Flash protection driver (fprotect)
+- Uses Hardware (BPROT, ACL, or SPU) to protect flash areas from being changed.
+- Used by the immutable bootloader.
+
 ## bootloader library (immutable bootloader)
 - Created a `bl_validate_firmware()` function, available to be called from subsequent boot steps, which can be used to ensure that a received upgrade will be accepted by the immutable bootloader.
 - Refactored bl_crypto_client into bl_client.

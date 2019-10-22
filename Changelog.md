@@ -2,7 +2,8 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
-## nRF Connect SDK copy of the MQTT library was dropped. The upstream MQTT library is used all across the NCS now.
+## MQTT
+nRF Connect SDK copy of the MQTT library was dropped. The upstream MQTT library is used all across the NCS now.
 
 ## (new) DFU Context Handler
 - Introduced a new subsystem called the DFU context handler. Its purpose is to abstract the specific implementation of how a DFU procedure is implemented.

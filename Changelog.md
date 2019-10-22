@@ -3,7 +3,7 @@ This page contains a log of changes that have been merged into the master branch
 # `master` branch
 
 ## (new) DFU Context Handler
-- introduced a new subsystem called the DFU context handler. Its purpose is to abstract the specific implementation of how a DFU procedure is implemented.
+- Introduced a new subsystem called the DFU context handler. Its purpose is to abstract the specific implementation of how a DFU procedure is implemented.
 
 ## Flash protection driver (fprotect)
 - Uses Hardware (BPROT, ACL, or SPU) to protect flash areas from being changed.

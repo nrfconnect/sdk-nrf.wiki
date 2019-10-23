@@ -125,6 +125,7 @@ nRF Connect SDK copy of the MQTT library was dropped. The upstream MQTT library 
 * Added cloud command decoder module which parses incoming json strings.
 * Added an application reboot in case MQTT CONNACK is missing from the nRF Cloud server.
 * Fixes a bug, where invalid RSRP values (not known / not detectable) were sent to the cloud.
+* Added service info JSON to the device info shadow data.
 
 ## (new) Generic cloud API
 Introduced a generic cloud API for the applications, with an implementation for the nRFCloud.

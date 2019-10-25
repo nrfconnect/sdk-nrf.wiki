@@ -87,6 +87,7 @@ nRF Connect SDK copy of the MQTT library was dropped. The upstream MQTT library 
 - Added support to specify an access point name for the packet data network.
 - Header moved under `/net` from root include folder.
 - A `DOWNLOAD_CLIENT_EVT_ERROR` is now reported when unable to parse the HTTP header, with error reason `EBADMSG`.
+- Returning 0 when receiving `DOWNLOAD_CLIENT_EVT_ERROR` will now let the library retry the download.
 
 ## bsdlib
 - bsdlib_init() now returns the value of bsd_init(), instead of (only) zero.

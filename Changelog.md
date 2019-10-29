@@ -2,6 +2,8 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) CC310 entropy driver utilizing nrf_cc310_platform lib
+
 ## AWS FOTA Sample
 - Add warning message when provisioning certificates that they will be stored in application core flash(readable flash) and visible on modem traces.
 - Change default Security Tag to not be the same as nRF Cloud to ensure users don't overwrite their nRF Cloud Certificates

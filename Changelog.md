@@ -138,6 +138,7 @@ nRF Connect SDK copy of the MQTT library was dropped. The upstream MQTT library 
 * Fixes a bug, where invalid RSRP values (not known / not detectable) were sent to the cloud.
 * Added service info JSON to the device info shadow data.
 * Added light sensor handling in the application.
+* Added FOTA support (app and modem) in the asset_tracker.
 
 ## (new) Generic cloud API
 Introduced a generic cloud API for the applications, with an implementation for the nRFCloud.

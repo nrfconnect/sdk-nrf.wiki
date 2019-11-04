@@ -5,6 +5,8 @@ This page contains a log of changes that have been merged into the master branch
 ## nrf_desktop application
 * Add ble_qos module for channel map maintenance
 
+# nRF Connect SDK v1.1.0
+
 ## (new) CC310 entropy driver utilizing nrf_cc310_platform lib
 
 ## AWS FOTA Sample

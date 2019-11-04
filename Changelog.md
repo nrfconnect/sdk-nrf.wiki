@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## FOTA Download
+* Implement download retry mechanism in case of socket errors.
+
 ## nrf_desktop application
 * Add ble_qos module for channel map maintenance
 

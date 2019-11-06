@@ -2,6 +2,12 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) Serial LTE Modem sample
+* The Serial LTE Modem (SLM) project is an enhancement to at_client sample
+  - support TCP/IP proprietary AT commands
+  - support GPS proprietary AT commands
+  - support communication to external MCU over UART
+
 ## FOTA Download
 * Implement download retry mechanism in case of socket errors.
 

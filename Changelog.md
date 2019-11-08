@@ -16,7 +16,24 @@ This page contains a log of changes that have been merged into the master branch
 
 # nRF Connect SDK v1.1.0
 
+## Crypto
+Added [nrf_cc310_platform](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrfxlib/crypto/nrf_cc310_platform/CHANGELOG.html) library v0.9.1 (experimental release)
+- Provides support for Initialization of Arm CC310 hardware accelerator with or without RNG support.
+- Provides support for setting RTOS specific mutex and abort handling in Arm CC310 crypto libraries.
+- Provides APIs to generate entropy.
+
+Added [nrf_cc310_mbedcrypto](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrfxlib/crypto/nrf_cc310_mbedcrypto/CHANGELOG.html) library v0.9.1 (experimental release)
+- Provides support to do hardware-accelerated cryptography using Arm CryptoCell CC310 in select architectures
+- Contains miscellaneous bugfixes
+
+## (new) CC310 hardware driver utilizing nrf_cc310_platform library
+Zephyr driver providing initialization of ARM CC310 hardware accelerator.
+- Initializes Arm CC310 hardware with or without RNG support dependent on configuration.
+- Initializes Zephyr RTOS mutexes used in nrf_cc310_platform and nrf_cc310_mbedcrypto libraries.
+- Initializes Abort handling in nrf_cc310_platform and nrf_cc310_mbedcrypto libraries.
+
 ## (new) CC310 entropy driver utilizing nrf_cc310_platform lib
+Zephyr driver providing entropy from Arm CC310 hardware accelerator.
 
 ## AWS FOTA Sample
 - Add warning message when provisioning certificates that they will be stored in application core flash(readable flash) and visible on modem traces.

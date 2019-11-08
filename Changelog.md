@@ -131,6 +131,7 @@ nRF Connect SDK copy of the MQTT library was dropped. The upstream MQTT library 
 
 ## AT Command driver
 * Added option to initialize the driver manually.
+* Fixed detection of CME / CMS errors
 
 ## nrf9160_pca20035 board
 * Removed support for earlier hardware versions of nrf52840_pca20035 and nrf9160_pca20035. From now on, only the latest hardware version is supported.

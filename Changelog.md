@@ -35,6 +35,12 @@ Zephyr driver providing initialization of ARM CC310 hardware accelerator.
 ## (new) CC310 entropy driver utilizing nrf_cc310_platform lib
 Zephyr driver providing entropy from Arm CC310 hardware accelerator.
 
+## Nordic Security Module - nrf_security
+- Refactored build system and configuration
+- Fixed a bugs in AES glue layer preventing correct decryption
+- Upgraded to point to mbed TLS version 2.16.3
+- Integrated with nrf_cc310_platform and nrf_cc310_mbedcrypto version 0.9.1
+
 ## AWS FOTA Sample
 - Add warning message when provisioning certificates that they will be stored in application core flash(readable flash) and visible on modem traces.
 - Change default Security Tag to not be the same as nRF Cloud to ensure users don't overwrite their nRF Cloud Certificates

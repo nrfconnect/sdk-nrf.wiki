@@ -106,6 +106,7 @@ nRF Connect SDK copy of the MQTT library was dropped. The upstream MQTT library 
 ## liblwm2m_carrier
 - added LwM2M carrier library with Verizon Wireless network support
 - Added lwm2m_carrier sample
+- Updated LwM2M carrier library to version 0.8.0
 
 ## lte_link_control changes:
 - added PLMN lock option, default false

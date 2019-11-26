@@ -2,6 +2,8 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) ZZHC library required to connect to China Telecom network
+
 ## (new) Serial LTE Modem sample
 * The Serial LTE Modem (SLM) project is an enhancement to at_client sample
   - support TCP/IP proprietary AT commands

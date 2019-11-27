@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## nrf_cloud library
+* Removed button/switch pairing method from nRF Cloud FSM.
+
 ## asset_tracker application
 * Added high/low threshold configuration command handling for sensor data.
 

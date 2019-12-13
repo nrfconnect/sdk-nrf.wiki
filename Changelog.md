@@ -30,6 +30,9 @@ This page contains a log of changes that have been merged into the master branch
 MPSL (Multi-Protocol Service Layer) is a library of common services for single and multi-protocol implementations.
 - Added MPSL 0.5.0-1.prealpha.
 
+## Settings
+- Reduced the default partition size for settings storage.
+
 # nRF Connect SDK v1.1.0
 See https://developer.nordicsemi.com/nRF_Connect_SDK/doc/1.1.0/nrf/doc/release-notes-1.1.0.html
 

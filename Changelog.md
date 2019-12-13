@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## dfu_target_mcuboot
+* Add settings as a way to store the write progress of an MCUboot style target upgrade allowing it to be persisted across an reboot.
+
 ## nrf_cloud library
 * Removed button/switch pairing method from nRF Cloud FSM.
 

@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## fw_info
+* Rename ABIs to EXT_APIs.
+
 ## Build system
 * Fixed bug where user defined hex file was not included in merge operation.
 

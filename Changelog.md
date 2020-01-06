@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## Build system
+* Fixed bug where user defined hex file was not included in merge operation.
+
 ## dfu_target_mcuboot
 * Added settings as a way to store the write progress of an MCUboot style target upgrade allowing it to be persisted across an reboot.
 

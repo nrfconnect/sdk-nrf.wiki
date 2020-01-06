@@ -4,6 +4,9 @@ This page contains a log of changes that have been merged into the master branch
 
 ## fw_info
 * Rename ABIs to EXT_APIs.
+* Remove memeq() in favor of regular memcmp()
+* Rename __ext_api() to EXT_API() since names starting with '__' are reserved for the compiler.
+* Add new configs CONFIG_*_EXT_API_REQUIRED and CONFIG_*_EXT_API_ENABLED for, respectively, users and providers of EXT_APIs.
 
 ## Build system
 * Fixed bug where user defined hex file was not included in merge operation.

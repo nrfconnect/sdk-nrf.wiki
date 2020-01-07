@@ -11,6 +11,7 @@ This page contains a log of changes that have been merged into the master branch
 * Remove `memeq()` in favor of regular `memcmp()`
 * Rename `__ext_api()` to `EXT_API()` since names starting with '__' are reserved for the compiler.
 * Add new configs `CONFIG_*_EXT_API_REQUIRED` and `CONFIG_*_EXT_API_ENABLED` for, respectively, users and providers of EXT_APIs.
+* Rename firmware_size, firmware_address, and firmware_version to size, address, and version.
 
 ## Build system
 * Fixed bug where user defined hex file was not included in merge operation.

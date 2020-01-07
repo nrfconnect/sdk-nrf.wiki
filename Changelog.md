@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## Immutable Bootloader
+* nRF91: Move provision data (slot sizes/addresses, and public keys) to OTP.
+* Implement invalidation of public keys.
+
 ## fw_info
 * Rename ABIs to EXT_APIs.
 * Remove `memeq()` in favor of regular `memcmp()`

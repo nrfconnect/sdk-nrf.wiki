@@ -2,6 +2,12 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## liblwm2m_carrier 0.8.1
+* New version of liblwm2m_carrier.
+
+## (new) modem_key_mgmt
+* Library to provision security credentials to the nRF9160 modem, replaces bsdlib's `nrf_inbuilt_key` APIs.
+
 ## Immutable Bootloader
 * nRF91: Move provision data (slot sizes/addresses, and public keys) to OTP.
 * Implement invalidation of public keys.

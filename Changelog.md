@@ -2,6 +2,11 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) AWS IoT Cloud library
+* The library currently supports the following features:
+  - TLS secured MQTT transmission protocol
+  - Firmware-Over-The-Air (FOTA)
+
 ## liblwm2m_carrier 0.8.1
 * New version of liblwm2m_carrier.
 

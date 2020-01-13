@@ -2,6 +2,23 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## at_cmd
+ * moved from /drivers to /lib
+## lte_link_control
+ * move from /drivers to /lib
+## fprotect
+ * move from /drivers to /lib
+## flash_patch
+ * move from /drivers to /lib
+## adp536x
+ * move from /drivers to /lib
+## st25r3911b
+ * move from /drivers to /lib
+## nrf9160_gps
+ * moved from /drivers to /drivers/gps
+## gps_sim
+ * moved from /drivers to /drivers/gps
+
 ## (new) AWS IoT Cloud library
 * The library currently supports the following features:
   - TLS secured MQTT transmission protocol

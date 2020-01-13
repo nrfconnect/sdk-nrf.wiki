@@ -38,6 +38,8 @@ This page contains a log of changes that have been merged into the master branch
 * Added high/low threshold configuration command handling for sensor data.
 * Modified command format to match format used by nRF Cloud.
 * Implemented receiving modem AT commands from the cloud and returning the modem's response.
+* Implemented interval commands from cloud to device. Environmental and light sensors support changing the poll/send
+interval from the cloud (terminal card).
 
 ## (new) ZZHC library
 * The library is required to connect to China Telecom network

@@ -2,6 +2,8 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## spm
+ * Made NRF_REGULATORS peripheral NON-SECURE accessible by default
 ## at_cmd
  * moved from /drivers to /lib
 ## lte_link_control

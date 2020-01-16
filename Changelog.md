@@ -48,7 +48,11 @@ This page contains a log of changes that have been merged into the master branch
 * Fixed bug where user defined hex file was not included in merge operation.
 
 ## dfu_target_mcuboot
-* Added settings as a way to store the write progress of an MCUboot style target upgrade allowing it to be persisted across an reboot.
+* Added settings as a way to store the write progress of an MCUboot style target upgrade allowing the progress to be persisted across an reboot.
+
+## AWS Fota
+* Added resumption of jobs marked as `IN_PROGRESS` resulting in a more robust FOTA operation through AWS IoT Jobs.
+* Added reporting of offset through the `statusDetails` field in an AWS IoT Job. This allows for tracking the progress of an FOTA operation more precisely.
 
 ## nrf_cloud library
 * Removed button/switch pairing method from nRF Cloud FSM.

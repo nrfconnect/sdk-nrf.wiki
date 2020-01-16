@@ -1,7 +1,8 @@
 This page contains a log of changes that have been merged into the master branch since the last release, in reverse chronological order (latest changes first).
 
 # `master` branch
-
+## download client
+ * Added `CONFIG_DOWNLOAD_CLIENT_MAX_TLS_FRAGMENT_SIZE` to configure TLS fragment sizes independently.
 ## spm
  * Made NRF_REGULATORS peripheral NON-SECURE accessible by default
 ## at_cmd

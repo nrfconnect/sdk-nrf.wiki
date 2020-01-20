@@ -5,6 +5,7 @@ This page contains a log of changes that have been merged into the master branch
  * Added `CONFIG_DOWNLOAD_CLIENT_MAX_TLS_FRAGMENT_SIZE` to configure TLS fragment sizes independently.
 ## spm
  * Made NRF_REGULATORS peripheral NON-SECURE accessible by default
+ * added RTC0, configured non-secure by default
 ## at_cmd
  * moved from /drivers to /lib
 ## lte_link_control

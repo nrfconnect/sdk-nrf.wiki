@@ -64,6 +64,7 @@ This page contains a log of changes that have been merged into the master branch
 * Implemented receiving modem AT commands from the cloud and returning the modem's response.
 * Implemented interval commands from cloud to device. Environmental and light sensors support changing the poll/send
 interval from the cloud (terminal card).
+* Replaced `printk` calls with logger subsystem calls.
 
 ## (new) ZZHC library
 * The library is required to connect to China Telecom network

@@ -54,6 +54,10 @@ This page contains a log of changes that have been merged into the master branch
     * Added settings as a way to store the write progress of an MCUboot style target upgrade allowing the progress to be persisted across an reboot.
 * Fixed issue with `dfu_target_done` would printing out `unable to deinitialize dfu resource` when no target was initialized.
 
+## FOTA Download
+* Add optional progress event to call back so that the consumer of the library can be notified with the `number of bytes` which have been downloaded.
+* Fixed issue where FOTA Download would continue downloading even if the `dfu_target_write` failed.
+
 ## AWS Fota
 * Added resumption of jobs marked as `IN_PROGRESS` resulting in a more robust FOTA operation through AWS IoT Jobs.
 * Added reporting of offset through the `statusDetails` field in an AWS IoT Job. This allows for tracking the progress of an FOTA operation more precisely.

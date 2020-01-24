@@ -1,6 +1,10 @@
 This page contains a log of changes that have been merged into the master branch since the last release, in reverse chronological order (latest changes first).
 
 # `master` branch
+
+## (new) https_client sample
+ * Add https_client sample to show how to provision a TLS certificate and connect to a HTTPS server.
+
 ## download client
  * Added `CONFIG_DOWNLOAD_CLIENT_MAX_TLS_FRAGMENT_SIZE` to configure TLS fragment sizes independently.
 ## spm

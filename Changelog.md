@@ -80,6 +80,7 @@ This page contains a log of changes that have been merged into the master branch
 * Implemented interval commands from cloud to device. Environmental and light sensors support changing the poll/send
 interval from the cloud (terminal card).
 * Replaced `printk` calls with logger subsystem calls.
+* Added separate workqueue for the application, instead of using the system workqueue.
 
 ## (new) ZZHC library
 * The library is required to connect to China Telecom network

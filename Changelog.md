@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) cloud_client sample
+ * The sample is intended to showcase the generic cloud API and its functionality.
+
 ## (new) https_client sample
  * Add https_client sample to show how to provision a TLS certificate and connect to a HTTPS server.
 

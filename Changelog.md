@@ -13,7 +13,7 @@ This page contains a log of changes that have been merged into the master branch
  * Added support for non-default ports
 
 ## spm
- * Made NRF_REGULATORS peripheral NON-SECURE accessible by default
+ * Made NRF_REGULATORS and NRF_WDT peripherals NON-SECURE accessible by default
  * added RTC0, configured non-secure by default
  * Fixed bug where SPM tried to set the IRQ target state of P0 peripheral
 ## at_cmd

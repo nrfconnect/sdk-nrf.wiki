@@ -49,6 +49,13 @@ This page contains a log of changes that have been merged into the master branch
 * Implement invalidation of public keys.
 
 ## fw_info
+* Restructure entire fw_info structure:
+ ** Add field to invalidate the structure.
+ ** Add Reserved fields for future use.
+ ** EXT_APIs are now in a list at the end of the fw_info structure, instead of available behind a function call.
+ ** EXT_APIs can be requested by adding a request structure to a list after the EXT_API list itself.
+* EXT_API requests are now be checked against EXT_APIs by the bootloader before booting the image.
+* Add two new allowed offsets for the struct: 0x0 and 0x1000 bytes.
 * Rename ABIs to EXT_APIs.
 * Remove `memeq()` in favor of regular `memcmp()`
 * Rename `__ext_api()` to `EXT_API()` since names starting with '__' are reserved for the compiler.

@@ -78,6 +78,7 @@ This page contains a log of changes that have been merged into the master branch
 * Added resumption of jobs marked as `IN_PROGRESS` resulting in a more robust FOTA operation through AWS IoT Jobs.
 * Added reporting of offset through the `statusDetails` field in an AWS IoT Job. This allows for tracking the progress of an FOTA operation more precisely.
 * Removed unused `app_version` parameter from `aws_fota_init` function.
+* Change in return meaning of `aws_fota_mqtt_evt_handler` where `0` now means success and no further handling and `1` means further processing is required by the `mqtt_evt_handler` which called `aws_fota_mqtt_evt_handler`. So the meaning of `1` and `0` has been reversed.
 
 ## nrf_cloud library
 * Removed button/switch pairing method from nRF Cloud FSM.

@@ -44,8 +44,8 @@ This page contains a log of changes that have been merged into the master branch
 ## Crypto
 * Added low-level cryptographic test suite using NIST, RFCs and custom test vectors.
 * Added nrf_cc310_mbedcrypto/nrf_cc310_platform library version 0.9.2
-** Fixes power efficiency issues.
-** Library adds experimental use of CryptoCell interrupt instead of busy waits.
+ ** Fixes power efficiency issues.
+ ** Library adds experimental use of CryptoCell interrupt instead of busy waits.
 
 ## hw_cc310
 * Added support for CryptoCell interrupt in driver.

@@ -41,6 +41,15 @@ This page contains a log of changes that have been merged into the master branch
 ## liblwm2m_carrier 0.8.1
 * New version of liblwm2m_carrier.
 
+## Crypto
+* Added low-level cryptographic test suite using NIST, RFCs and custom test vectors.
+* Added nrf_cc310_mbedcrypto/nrf_cc310_platform library version 0.9.2
+** Fixes power efficiency issues.
+** Library adds experimental use of CryptoCell interrupt instead of busy waits.
+
+## hw_cc310
+* Added support for CryptoCell interrupt in driver.
+
 ## (new) modem_key_mgmt
 * Library to provision security credentials to the nRF9160 modem, replaces bsdlib's `nrf_inbuilt_key` APIs.
 

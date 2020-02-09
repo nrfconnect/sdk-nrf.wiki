@@ -66,8 +66,6 @@ This page contains a log of changes that have been merged into the master branch
 * Fixed bug where user defined hex file was not included in merge operation.
 
 ## dfu_target
-* dfu_target_mcuboot
-    * Added settings as a way to store the write progress of an MCUboot style target upgrade allowing the progress to be persisted across an reboot.
 * Fixed issue with `dfu_target_done` would printing out `unable to deinitialize dfu resource` when no target was initialized.
 
 ## FOTA Download

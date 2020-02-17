@@ -3,10 +3,10 @@ This page contains a log of changes that have been merged into the master branch
 # `master` branch
 
 ## `at_cmd` library:
- * Add protection against multiple initialization
+ * Added protection against multiple initialization
 
 ## `http_application_update` sample
- * Add support for `bsdlib` initialization at system startup
+ * Added support for `bsdlib` initialization at system startup
 
 ## `cloud` API:
  * Improved `cloud_connect` error handling.

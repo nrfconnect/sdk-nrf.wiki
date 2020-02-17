@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `bsdlib` library:
+ * Added `NRF_EDOM` errno translation
+
 ## `at_cmd` library:
  * Added protection against multiple initialization
 

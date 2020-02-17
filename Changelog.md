@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `cloud` API:
+ * Improved `cloud_connect` error handling.
+
 # nRF Connect SDK v1.2.0
 See https://developer.nordicsemi.com/nRF_Connect_SDK/doc/1.2.0/nrf/doc/release-notes-1.2.0.html
 

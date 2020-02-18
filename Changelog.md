@@ -4,6 +4,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `bsdlib` library:
  * Added `NRF_EDOM` errno translation
+ * Added `getaddrinfo` return value translation
 
 ## `at_cmd` library:
  * Added protection against multiple initialization

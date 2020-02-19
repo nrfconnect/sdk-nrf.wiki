@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `aws_fota` library:
+ * Switched from Zephyr's JSON parser to cJSON
+
 ## `bsdlib` library:
  * Added `NRF_EDOM` errno translation
  * Added `getaddrinfo` return value translation

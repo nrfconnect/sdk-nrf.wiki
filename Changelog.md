@@ -9,6 +9,9 @@ This page contains a log of changes that have been merged into the master branch
  * Added `NRF_EDOM` errno translation
  * Added `getaddrinfo` return value translation
 
+## `at_notif` library:
+ * Added protection against multiple initialization
+
 ## `at_cmd` library:
  * Added protection against multiple initialization
 

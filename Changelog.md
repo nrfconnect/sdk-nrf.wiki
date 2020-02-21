@@ -2,6 +2,12 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `spm` library:
+ * Disable SPM_SERVICE_PREVALIDATE since it requires the immutable bootloader.
+
+## Immutable bootloader:
+ * Fix bug so it works with nRF53 SPU flash regions.
+
 ## `serial_lte_modem` sample: 
  * Added AT#XCLAC and AT#XPING commands
 

@@ -3,9 +3,11 @@ This page contains a log of changes that have been merged into the master branch
 # `master` branch
 
 ## `spm` library:
+ * The secure_services sample now supports disabling some services, so it works in more bootloader configurations.
  * Disable SPM_SERVICE_PREVALIDATE since it requires the immutable bootloader.
 
 ## Immutable bootloader:
+ * Expose `fw_info_ext_api_provide()` as an EXT_API, so MCUboot can use it to provide EXT_APIs from B0 to its images. This means that requesting EXT_APIs in apps works even if MCUboot is included.
  * Fix bug so it works with nRF53 SPU flash regions.
 
 ## `serial_lte_modem` sample: 

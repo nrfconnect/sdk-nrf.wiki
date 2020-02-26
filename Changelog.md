@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `asset_tracker` application:
+ * Ignore invalid RSRP values
+
 ## `esb` subsystem:
  * The subsystem has been renamed to `esb` and moved from `subsys/enhanced_shockburst` to `subsys/esb`.
  * The header file and all data types have been renamed to align with the above change.

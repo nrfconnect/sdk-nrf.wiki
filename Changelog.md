@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `esb` subystem:
+ * The subsystem has been renamed to `esb` and moved from `subsys/enhanced_shockburst` to `subsys/esb`.
+ * The header file and all data types have been renamed to align with the above change.
+
 ## `spm` library:
  * The secure_services sample now supports disabling some services, so it works in more bootloader configurations.
  * Disable SPM_SERVICE_PREVALIDATE since it requires the immutable bootloader.

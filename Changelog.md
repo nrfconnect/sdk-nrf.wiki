@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) `date_time` library
+ * The library maintains the current date time UTC from multiple time sources (modem, NTP servers).
+
 ## `asset_tracker` application:
  * Ignore invalid RSRP values
 

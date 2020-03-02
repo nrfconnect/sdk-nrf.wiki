@@ -19,6 +19,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `serial_lte_modem` sample: 
  * Added AT#XCLAC and AT#XPING commands
+ * Added low power idle mode.
 
 ## `aws_fota` library:
  * Switched from Zephyr's JSON parser to cJSON

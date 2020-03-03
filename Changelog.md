@@ -2,7 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
-## (new) `date_time` library
+## `nrf_cloud` library:
+ * Added % FOTA download progress monitoring.
+
+## (new) `date_time` library:
  * The library maintains the current date time UTC from multiple time sources (modem, NTP servers).
 
 ## `asset_tracker` application:
@@ -37,7 +40,7 @@ This page contains a log of changes that have been merged into the master branch
 ## `at_cmd` library:
  * Added protection against multiple initialization
 
-## `http_application_update` sample
+## `http_application_update` sample:
  * Added support for `bsdlib` initialization at system startup
 
 ## `cloud` API:

@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## Build system:
+ * Facilitate defining non-secure boards Out Of Tree. Any board matching *_ns or *ns will now be considered non-secure, and will have the child images board set to the secure variant.
+
 ## `nrf_cloud` library:
  * Added % FOTA download progress monitoring.
 

@@ -29,6 +29,9 @@ This page contains a log of changes that have been merged into the master branch
 ## `serial_lte_modem` sample: 
  * Added AT#XCLAC and AT#XPING commands
  * Added low power idle mode.
+ * Added support for TCP/UDP server.
+ * Added support for TLS/DTLS client.
+ * Added AT#XSOCKETOPT and AT#XGETADDRINFO commands.
 
 ## `aws_fota` library:
  * Switched from Zephyr's JSON parser to cJSON

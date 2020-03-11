@@ -2,6 +2,36 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## at_cmd
+Moved header file to /include/modem
+
+## at_cmd_parser
+Moved header file to /include/modem
+
+## at_notif
+Moved header file to /include/modem
+
+## at_params
+Moved header file to /include/modem
+
+## bsdlib
+Moved header file to /include/modem
+
+## lte_lc
+Moved header file to /include/modem
+
+## modem_info
+Moved header file to /include/modem
+
+## modem_key_mgmt
+Moved header file to /include/modem
+
+## pdn_management
+Moved header file to /include/modem
+
+## sms
+Moved header file to /include/modem
+
 ## Build system:
  * Facilitate defining non-secure boards Out Of Tree. Any board matching *_ns or *ns will now be considered non-secure, and will have the child images board set to the secure variant.
 

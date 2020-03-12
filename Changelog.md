@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `dfu_target_mcuboot`
+Store the offset of the `flash_img_ctx` struct instead of the entire struct when saving the progress.
+
 ## `at_cmd`
 Moved header file to `/include/modem`
 

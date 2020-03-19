@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) `cpu_load` library
+ * Added a debug module for measuring CPU load.
+
 ## `nrf9160_gps` driver:
  * GPS API was reworked.
  * nRF9160 GPS driver and samples were updated with the changes accordingly.

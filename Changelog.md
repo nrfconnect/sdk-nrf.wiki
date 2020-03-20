@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) `nrf_cloud_agps` sample
+ * A minimal sample showing how nRF Cloud and A-GPS can be used together.
+
 ## (new) `cpu_load` library
  * Added a debug module for measuring CPU load.
 
@@ -57,12 +60,14 @@ Merged header into `cloud.h`
 
 ## `nrf_cloud` library:
  * Added % FOTA download progress monitoring.
+ * Added nRF Cloud A-GPS support.
 
 ## (new) `date_time` library:
  * The library maintains the current date time UTC from multiple time sources (modem, NTP servers).
 
 ## `asset_tracker` application:
- * Ignore invalid RSRP values
+ * Ignore invalid RSRP values.
+ * Added nRF Cloud A-GPS support.
 
 ## `esb` subsystem:
  * The subsystem has been renamed to `esb` and moved from `subsys/enhanced_shockburst` to `subsys/esb`.

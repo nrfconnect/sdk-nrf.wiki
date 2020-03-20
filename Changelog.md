@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `gps` sample
+ * GPS is now stopped while AGPS data is downloaded.
+ * `getaddrinfo` will now take several attempts before reporting failure.
+
 ## (new) `nrf_cloud_agps` sample
  * A minimal sample showing how nRF Cloud and A-GPS can be used together.
 

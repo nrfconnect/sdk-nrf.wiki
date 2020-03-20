@@ -69,6 +69,7 @@ Merged header into `cloud.h`
 ## `asset_tracker` application:
  * Ignore invalid RSRP values.
  * Added nRF Cloud A-GPS support.
+ * Moved JSON handling from main to cloud_codec.
 
 ## `esb` subsystem:
  * The subsystem has been renamed to `esb` and moved from `subsys/enhanced_shockburst` to `subsys/esb`.

@@ -11,6 +11,7 @@ This page contains a log of changes that have been merged into the master branch
 ## `nrf9160_gps` driver:
  * GPS API was reworked.
  * nRF9160 GPS driver and samples were updated with the changes accordingly.
+ * Fixed issues related to stopping GPS search.
 
 ## `aws_iot` library:
  * Add missing FOTA events handling.

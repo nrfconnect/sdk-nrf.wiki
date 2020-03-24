@@ -101,6 +101,7 @@ Merged header into `cloud.h`
 ## `bsdlib` library:
  * Added `NRF_EDOM` errno translation
  * Added `getaddrinfo` return value translation
+ * Updated to version 0.6.2.
 
 ## `at_notif` library:
  * Added protection against multiple initialization

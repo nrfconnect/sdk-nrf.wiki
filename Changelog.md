@@ -93,6 +93,7 @@ Merged header into `cloud.h`
  * Added support for TCP/UDP server.
  * Added support for TLS/DTLS client.
  * Added AT#XSOCKETOPT and AT#XGETADDRINFO commands.
+ * Added support for transmitting arbitrary hexadecimal data.
 
 ## `aws_fota` library:
  * Switched from Zephyr's JSON parser to cJSON

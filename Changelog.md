@@ -2,7 +2,7 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
-## bl_storage
+## `bl_storage`
  * Rename provision.h/provision_flash.h to bl_storage, and allow including it in app.
  * Add docs and tests.
  * Add monotonic version counter. The immutable bootloader will not boot an app that has a lower version than the monotonic counter.

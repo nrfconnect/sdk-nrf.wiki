@@ -2,6 +2,14 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## bl_storage
+ * Rename provision.h/provision_flash.h to bl_storage, and allow including it in app.
+ * Add docs and tests.
+ * Add monotonic version counter. The immutable bootloader will not boot an app that has a lower version than the monotonic counter.
+
+## `spm`
+ * Make the SPM compatible with nRF53 (with or without Erratum 19).
+
 ## `gps` sample
  * GPS is now stopped while AGPS data is downloaded.
  * `getaddrinfo` will now take several attempts before reporting failure.

@@ -7,7 +7,7 @@ This page contains a log of changes that have been merged into the master branch
  * Add docs and tests.
  * Add monotonic version counter. The immutable bootloader will not boot an app that has a lower version than the monotonic counter.
 
-## `spm`
+## `spm` library
  * Make the SPM compatible with nRF53 (with or without Erratum 19).
 
 ## `gps` sample

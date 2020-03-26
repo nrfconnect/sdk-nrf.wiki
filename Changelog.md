@@ -74,6 +74,7 @@ Merged header into `cloud.h`
  * Ignore invalid RSRP values.
  * Added nRF Cloud A-GPS support.
  * Moved JSON handling from main to cloud_codec.
+ * Fix GPS trigger on motion (Thingy91).
 
 ## `esb` subsystem:
  * The subsystem has been renamed to `esb` and moved from `subsys/enhanced_shockburst` to `subsys/esb`.

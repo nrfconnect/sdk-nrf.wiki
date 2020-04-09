@@ -118,6 +118,7 @@ Merged header into `cloud.h`
 
 ## `at_cmd` library:
  * Added protection against multiple initialization
+ * Minor bugfixes.
 
 ## `http_application_update` sample:
  * Added support for `bsdlib` initialization at system startup

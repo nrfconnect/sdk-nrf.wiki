@@ -35,7 +35,8 @@ Store the offset of the `flash_img_ctx` struct instead of the entire struct when
 Moved header file to `/include/modem`
 
 ## `at_cmd_parser`
-Moved header file to `/include/modem`
+ * Moved header file to `/include/modem`
+ * Fixed parsing of quoted multiline strings.
 
 ## `at_notif`
 Moved header file to `/include/modem`

@@ -90,6 +90,7 @@ Merged header into `cloud.h`
  * Moved JSON handling from main to cloud_codec.
  * Fix GPS trigger on motion (Thingy91).
  * Added LED indication of blocked GPS (by LTE activity).
+ * Synchronize GPS enable state with cloud shadow.
 
 ## `esb` subsystem:
  * The subsystem has been renamed to `esb` and moved from `subsys/enhanced_shockburst` to `subsys/esb`.

@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `download_client` library
+ * Fixed DNS lookup when using non-default PDN.
+
 ## `bl_storage`
  * Rename provision.h/provision_flash.h to bl_storage, and allow including it in app.
  * Add docs and tests.

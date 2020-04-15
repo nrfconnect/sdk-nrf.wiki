@@ -54,7 +54,9 @@ Moved header file to `/include/modem`
 Moved header file to `/include/modem`
 
 ## `modem_key_mgmt`
-Moved header file to `/include/modem`
+ * Moved header file to `/include/modem`
+ * Added `modem_key_mgmt_cmp()` function to the API, which allows to compare with a credential stored in the modem.
+ * Various minor fixes.
 
 ## `pdn_management`
 Moved header file to `/include/modem`

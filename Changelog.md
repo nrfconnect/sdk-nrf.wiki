@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) `icalendar_parser` library
+ * Added a library to parse iCalendar data format.
+
 ## `download_client` library
  * Fixed DNS lookup when using non-default PDN.
 

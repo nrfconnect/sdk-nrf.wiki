@@ -80,6 +80,7 @@ Merged header into `cloud.h`
 ## `nrf_cloud` library:
  * Added % FOTA download progress monitoring.
  * Added nRF Cloud A-GPS support.
+ * Added support for MQTT persistent sessions.
 
 ## (new) `date_time` library:
  * The library maintains the current date time UTC from multiple time sources (modem, NTP servers).
@@ -114,6 +115,7 @@ Merged header into `cloud.h`
 
 ## `aws_fota` library:
  * Switched from Zephyr's JSON parser to cJSON
+ * Added support for MQTT persistent sessions.
 
 ## `bsdlib` library:
  * Added `NRF_EDOM` errno translation

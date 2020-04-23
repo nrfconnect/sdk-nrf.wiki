@@ -2,6 +2,11 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `lwm2m_client` sample
+ * Fixed invalid value of `APN` resource in Connectivity Monitoring object.
+ * Set Cell ID information in the Connectivity Monitoring object.
+ * Added delay to the reboot procedure, to allow to send a reply to the server.
+
 ## (new) `icalendar_parser` library
  * Added a library to parse iCalendar data format.
 

@@ -64,6 +64,7 @@ Moved header file to `/include/modem`
 ## `modem_info`
  * Moved header file to `/include/modem`
  * Fixed error in reading MODEM_INFO_RSRP.
+ * Added APN readout.
 
 ## `modem_key_mgmt`
  * Moved header file to `/include/modem`

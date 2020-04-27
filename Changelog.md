@@ -102,6 +102,7 @@ Merged header into `cloud.h`
  * Fix GPS trigger on motion (Thingy91).
  * Added LED indication of blocked GPS (by LTE activity).
  * Synchronize GPS enable state with cloud shadow.
+ * Added support for `lwm2m_carrier` library.
 
 ## `esb` subsystem:
  * The subsystem has been renamed to `esb` and moved from `subsys/enhanced_shockburst` to `subsys/esb`.

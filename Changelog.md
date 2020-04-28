@@ -124,6 +124,7 @@ Merged header into `cloud.h`
  * Added AT#XSOCKETOPT and AT#XGETADDRINFO commands.
  * Added support for transmitting arbitrary hexadecimal data.
  * Added support for TCP/UDP proxy service (optional).
+ * Added support for SUPL A-GPS.
 
 ## `aws_fota` library:
  * Switched from Zephyr's JSON parser to cJSON

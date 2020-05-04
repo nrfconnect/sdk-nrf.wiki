@@ -59,7 +59,8 @@ Moved header file to `/include/modem`
 Moved header file to `/include/modem`
 
 ## `lte_lc`
-Moved header file to `/include/modem`
+ * Moved header file to `/include/modem`
+ * Added the concept of events to the LTE link controller.
 
 ## `modem_info`
  * Moved header file to `/include/modem`

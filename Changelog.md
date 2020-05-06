@@ -92,6 +92,7 @@ Merged header into `cloud.h`
  * Added % FOTA download progress monitoring.
  * Added nRF Cloud A-GPS support.
  * Added support for MQTT persistent sessions.
+ * Cloud connection polling moved out of the application into a separate nrf_cloud thread.
 
 ## (new) `date_time` library:
  * The library maintains the current date time UTC from multiple time sources (modem, NTP servers).

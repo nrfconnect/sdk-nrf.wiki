@@ -2,6 +2,8 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+# `v1.2.99-dev1` tag
+
 ## `lwm2m_client` sample
  * Fixed invalid value of `APN` resource in Connectivity Monitoring object.
  * Set Cell ID information in the Connectivity Monitoring object.

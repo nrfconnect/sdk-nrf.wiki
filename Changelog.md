@@ -1,8 +1,32 @@
 This page contains a log of changes that have been merged into the master branch since the last release, in reverse chronological order (latest changes first).
 
 # `master` branch
-
 # `v1.2.99-dev1` tag
+
+## boards renamed
+ * nRF boards were renamed accordingly:
+
+old                  |    new
+:-------------------:|:-------------------|
+nrf5340_dk_nrf5340   |  nrf5340pdk_nrf5340
+nrf52_pca20020       |  thingy52_nrf52832
+nrf52840_pca10059    |  nrf52840dongle_nrf52840
+nrf52833_pca10100    |  nrf52833dk_nrf52833
+nrf52810_pca10040    |  nrf52dk_nrf52810
+nrf52_pca10040       |  nrf52dk_nrf52832
+nrf51_pca10031       |  nrf51dongle_nrf51422
+nrf52840_pca10090    |  nrf9160dk_nrf52840
+nrf9160_pca10090     |  nrf9160dk_nrf9160
+nrf52811_pca10056    |  nrf52840dk_nrf52811
+nrf52840_pca10056    |  nrf52840dk_nrf52840
+nrf51_pca10028       |  nrf51dk_nrf51422
+nrf52810_pca20045    |  nrf52810dmouse_nrf52810
+nrf52_pca20044       |  nrf52kbd_nrf52832
+nrf52_pca20037       |  nrf52dmouse_nrf52832
+nrf52840_pca20041    |  nrf52840gmouse_nrf52840
+nrf52833_pca10114    |  nrf52833donglev2_nrf52833
+nrf52833_pca10111    |  nrf52833dongle_nrf52833
+nrf52810_pca20045    |  nrf52810dmouse_nrf52810
 
 ## `lwm2m_client` sample
  * Fixed invalid value of `APN` resource in Connectivity Monitoring object.

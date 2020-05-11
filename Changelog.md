@@ -28,6 +28,13 @@ nrf52833_pca10114    |  nrf52833donglev2_nrf52833
 nrf52833_pca10111    |  nrf52833dongle_nrf52833
 nrf52810_pca20045    |  nrf52810dmouse_nrf52810
 
+## k_timeout_t type become the `timeout` type
+ * Kernel deprecated its integer type as timeout in (timeout, scheduling…) API, use k_timeout_t type instead.
+
+## C/C++ Devicetree generic API used everywhere
+ * C/C++ Devicetree value fetching API was reworked so it is using compatible strings and new function-like macros
+   in order to match properties see: https://docs.zephyrproject.org/latest/guides/dts/api-usage.html
+
 ## `lwm2m_client` sample
  * Fixed invalid value of `APN` resource in Connectivity Monitoring object.
  * Set Cell ID information in the Connectivity Monitoring object.

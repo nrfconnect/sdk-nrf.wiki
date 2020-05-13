@@ -3,6 +3,8 @@ This page contains a log of changes that have been merged into the master branch
 # `master` branch
 # `v1.2.99-dev1` tag
 
+* (new) Added OpenThread `coap_client` and `coap_server` samples
+
 ## boards renamed
  * nRF boards were renamed accordingly:
 

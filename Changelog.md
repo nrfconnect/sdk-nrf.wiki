@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `bsdlib`
+ * Updated `bsdlib` to version 0.7.1
+
 ## (new) OpenThread `coap_client` and `coap_server` samples
 
 # `v1.2.99-dev1` tag

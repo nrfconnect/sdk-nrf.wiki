@@ -2,6 +2,8 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) OpenThread `ot_cli` sample
+
 ## `bsdlib`
  * Updated `bsdlib` to version 0.7.1
 

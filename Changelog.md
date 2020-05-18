@@ -38,6 +38,8 @@ nrf52840_pca20041    |  nrf52840gmouse_nrf52840
 nrf52833_pca10114    |  nrf52833donglev2_nrf52833
 nrf52833_pca10111    |  nrf52833dongle_nrf52833
 nrf52810_pca20045    |  nrf52810dmouse_nrf52810
+nrf52840_pca20035    |  thingy91_nrf52840
+nrf9160_pca20035     |  thingy91_nrf9160
 
 ## k_timeout_t type become the `timeout` type
  * Kernel deprecated its integer type as timeout in (timeout, scheduling…) API, use k_timeout_t type instead.

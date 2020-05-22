@@ -2,6 +2,11 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) Zigbee `network_coordinator` and `light_bulb` samples
+
+## (new) `zboss` Zigbee stack
+ * Added support for `zboss` Zigbee stack
+
 ## (new) `ftp_client` library
  * The FTP client library can be used to download or upload FTP server files.
 

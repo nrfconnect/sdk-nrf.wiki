@@ -2,6 +2,8 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) Zigbee `light_switch` sample
+
 ## (new) Zigbee `network_coordinator` and `light_bulb` samples
 
 ## (new) `zboss` Zigbee stack

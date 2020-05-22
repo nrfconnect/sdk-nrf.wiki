@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) `ftp_client` library
+ * The FTP client library can be used to download or upload FTP server files.
+
 ## `fota_download` library
  * Added support for specifying TCP port for connections.
 

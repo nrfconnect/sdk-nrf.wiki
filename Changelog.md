@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `nrf_cloud` library
+ * Exposed MQTT topics to the nRF Cloud lib.
+
 ## `at_host` library
  * Use CR termination by default (revert the old behavior).
 

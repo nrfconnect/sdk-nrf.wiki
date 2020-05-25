@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `at_host` library
+ * Use CR termination by default (revert the old behavior).
+
 ## (new) Zigbee `light_switch` sample
 
 ## (new) Zigbee `network_coordinator` and `light_bulb` samples

@@ -20,6 +20,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `fota_download` library
  * Added support for specifying TCP port for connections.
+ * Add support to set APN used. 
 
 ## `serial_lte_modem` sample
  * Added support for MQTT commands.

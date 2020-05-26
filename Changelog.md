@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `http_application_update` sample
+ * Changed default download host and filename.
+
 ## `nrf_cloud` library
  * Exposed MQTT topics to the nRF Cloud lib.
 

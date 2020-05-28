@@ -46,6 +46,7 @@ This page contains a log of changes that have been merged into the master branch
 ## `bsdlib`
  * Updated `bsdlib` to version 0.7.1
  * Updated `bsdlib` to version 0.7.2
+ * Updated `bsdlib` to version 0.7.3
 
 ## (new) OpenThread `coap_client` and `coap_server` samples
 

@@ -2,7 +2,7 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
-## `aws` fota sample
+## `aws_fota` sample
  - bugfix, trim newline characters from client ID.
 
 ## `dfu` library:

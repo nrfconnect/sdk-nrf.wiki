@@ -3,10 +3,10 @@ This page contains a log of changes that have been merged into the master branch
 # `master` branch
 
 ## `aws_fota` sample
- - bugfix, trim newline characters from client ID.
+ * bugfix, trim newline characters from client ID.
 
 ## `dfu` library:
- - `dfu_target_modem` - fix failure on chunks larger than 2048 bytes.
+ * `dfu_target_modem` - fix failure on chunks larger than 2048 bytes.
 
 ## `lwm2m_client` sample
  * Added queue mode support.

@@ -4,6 +4,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `aws_fota` sample
  * bugfix, trim newline characters from client ID.
+ * bugfix, Sample tried to go online even if it was not offline
 
 ## `dfu` library:
  * `dfu_target_modem` - fix failure on chunks larger than 2048 bytes.
@@ -178,6 +179,7 @@ Merged header into `cloud.h`
 
 ## Build system:
  * Facilitate defining non-secure boards Out Of Tree. Any board matching *_ns or *ns will now be considered non-secure, and will have the child images board set to the secure variant.
+ * Added support for defining external flash in partition manager
 
 ## `nrf_cloud` library:
  * Added % FOTA download progress monitoring.

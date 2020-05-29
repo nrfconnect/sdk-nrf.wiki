@@ -235,6 +235,10 @@ Merged header into `cloud.h`
 ## `cloud` API:
  * Improved `cloud_connect` error handling.
 
+## `GPS` API:
+ * Rework of API to make it more flexible.
+ * An event handler can now be registered, and all event types from the GPS will be received, as opposed to the previous single trigger source.
+
 # nRF Connect SDK v1.2.0
 See https://developer.nordicsemi.com/nRF_Connect_SDK/doc/1.2.0/nrf/doc/release-notes-1.2.0.html
 

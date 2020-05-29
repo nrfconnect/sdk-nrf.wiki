@@ -44,6 +44,7 @@ This page contains a log of changes that have been merged into the master branch
 ## `serial_lte_modem` sample
  * Added support for MQTT commands.
  * Added support for FTP commands.
+ * Moved from `samples` to `applications`.
 
 ## `lte_lc` library
  * Allow to modify PSM/eDRX parameters at runtime.

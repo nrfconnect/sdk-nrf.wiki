@@ -177,6 +177,10 @@ Moved header file to `/include/net`
 ## `cloud_backend.h`
 Merged header into `cloud.h`
 
+## `nrf_nor_qspi`
+ * Support for single byte write/read
+ * Option for writing from Flash
+ * Now supports using external flash for MCUBoot
 
 ## Build system:
  * Facilitate defining non-secure boards Out Of Tree. Any board matching *_ns or *ns will now be considered non-secure, and will have the child images board set to the secure variant.

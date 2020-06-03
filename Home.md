@@ -3,3 +3,4 @@
 Welcome to the nRF Connect SDK wiki.
 
 * [[Changelog]]
+* [[Known issues]]

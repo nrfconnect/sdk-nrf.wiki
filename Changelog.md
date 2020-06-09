@@ -2,9 +2,28 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `nrf_desktop` application
+ * Documentation is complete.
+ * New HW supported: nrf52833dk_nrf52833, nrf52833dongle_nrf52833 and nrf52820dongle_nrf52820.
+ * Various small improvements and bug fixes.
+ * Added fail-safe erase module that, if enabled, erases settings after crash.
+ * Low-latency lock added to disable slave latency until device enters power down.
+ * Improved connection parameters update.
+ * Shell module was removed - shell configuration is done using Zephyr config options.
+ * Application boots using B0 bootloader when background DFU is enabled (B0 boots application directly from any slot).
+ * MCUBoot is used only on configurations with serial recovery through USB.
+ * Peripheral sends first report with delay (configurable) allowing central to be ready.
+ * Config channel uses dynamic module IDs.
+ * HID report data passing is reworked and unified.
+ * TX power changes to improve report rate.
+ * Improved usage of setting handlers.
+ * Improved filtering peripherals when central does scanning.
+ * Passkey support on keyboard (passkey required during device bonding).
+ * System control reports are supported on keyboard.
+
 ## `aws_fota` sample
  * bugfix, trim newline characters from client ID.
- * bugfix, Sample tried to go online even if it was not offline
+ * bugfix, Sample tried to go online even if it was not offline.
 
 ## `dfu` library:
  * `dfu_target_modem` - fix failure on chunks larger than 2048 bytes.

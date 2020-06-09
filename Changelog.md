@@ -31,11 +31,6 @@ This page contains a log of changes that have been merged into the master branch
 ## `lwm2m_client` sample
  * Added queue mode support.
 
-## `nrf_802154` radio driver
- * Updated radio driver to version 2.0.0-1.pre
- * Added initial support to `nrf_802154_sl` library (version 0.1.0)
- * Added configuration module for FEM, Antenna Diversity, and WiFi Coex.
-
 ## `http_application_update` sample
  * Changed default download host and filename.
 

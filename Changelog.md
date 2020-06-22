@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `lwm2m_client` sample
+ * Fixed invalid Kconfig option used (`CONFIG_FOTA_ERASE_PROGRESSIVELY`), which prevented progressive erase during FOTA.
+ * Added `overlay-nbiot` with finetuned CoAP/LWM2M parameters for NB-IoT networks.
+
 # nRF Connect SDK v1.3.0
 See https://developer.nordicsemi.com/nRF_Connect_SDK/doc/1.3.0/nrf/doc/release-notes-1.3.0.html
 

@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `bsdlib`
+ * Added offloading support for `SO_SNDTIMEO` option.
+
 ## `lwm2m_client` sample
  * Fixed invalid Kconfig option used (`CONFIG_FOTA_ERASE_PROGRESSIVELY`), which prevented progressive erase during FOTA.
  * Added `overlay-nbiot` with finetuned CoAP/LWM2M parameters for NB-IoT networks.

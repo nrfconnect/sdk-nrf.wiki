@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `zboss` stack
+ * Updated to version v3.3.2-alpha+4
+
 ## `asset_tracker` application
  * Added handling of sensor channel GET commands received from nRF Cloud.
 

@@ -4,6 +4,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `zboss` stack
  * Updated to version v3.3.2-alpha+4
+ * Added a binary serial interface for ZBOSS. This interface may be used for more efficient stack-level logging as well as running the interactive console, required by certification firmware.
 
 ## `asset_tracker` application
  * Added handling of sensor channel GET commands received from nRF Cloud.

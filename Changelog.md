@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `serial_lte_modem` application
+ * Added support for the MQTT username/password.
+
 ## `zboss` stack
  * Updated to version v3.3.2-alpha+4
  * Added a binary serial interface for ZBOSS. This interface may be used for more efficient stack-level logging as well as running the interactive console, required by certification firmware.

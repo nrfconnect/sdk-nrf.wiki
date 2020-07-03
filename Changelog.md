@@ -16,6 +16,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `bsdlib`
  * Added offloading support for `SO_SNDTIMEO` option.
+ * Updated bsdlib to version 0.7.5.
 
 ## `lwm2m_client` sample
  * Fixed invalid Kconfig option used (`CONFIG_FOTA_ERASE_PROGRESSIVELY`), which prevented progressive erase during FOTA.

@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `at_cmd` library
+ * Reimplemented the library to enable asynchronous handling of commands and reduce memory usage.
+
 ## `fota_download` library
  * Added missing call to `dfu_target_done` in case `dfu_target_write` failed.
 

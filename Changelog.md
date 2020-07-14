@@ -2,6 +2,8 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) OpenThread `ncp` sample
+
 ## `serial_lte_modem` application
  * Added support for the MQTT username/password.
  * Added status read of TCP Proxy server/client when it's not started/connected yet.

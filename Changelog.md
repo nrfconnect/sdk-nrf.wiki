@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `fota_download` library
+ * Added missing call to `dfu_target_done` in case `dfu_target_write` failed.
+
 ## (new) OpenThread `ncp` sample
 
 ## `serial_lte_modem` application

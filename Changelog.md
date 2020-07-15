@@ -2,6 +2,15 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `openthread/cli` sample
+ * Switched to RNG peripheral as an entropy source.
+
+## `openthread/coap_client` sample
+ * Switched to RNG peripheral as an entropy source.
+
+## `openthread/coap_server` sample
+ * Switched to RNG peripheral as an entropy source.
+
 ## `at_cmd` library
  * Reimplemented the library to enable asynchronous handling of commands and reduce memory usage.
 

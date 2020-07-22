@@ -31,7 +31,7 @@ This page contains a log of changes that have been merged into the master branch
  * Added support for partial receiving of RX data (in TCP/IP proxy).
 
 ## `zboss` stack
- * Updated to version v3.3.2-alpha+4
+ * Updated to version v3.3.2-alpha+5
  * Added a binary serial interface for ZBOSS. This interface may be used for more efficient stack-level logging as well as running the interactive console, required by certification firmware.
  * Added script to generate Zigbee OTA package.
 

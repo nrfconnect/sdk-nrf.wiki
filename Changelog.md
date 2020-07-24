@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `lte_lc` library
+ * Parse PSM configuration only when the device is registered to a network to avoid confusing error messages.
+
 ## `gps` driver
  * Updated the frequency range of the external GPS amplifier.
 

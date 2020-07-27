@@ -22,6 +22,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `at_cmd` library
  * Reimplemented the library to enable asynchronous handling of commands and reduce memory usage.
+ * Only match `OK` or `ERROR` in the response if they are at the end (in case those strings are part of the response, like in certificate).
 
 ## `fota_download` library
  * Added missing call to `dfu_target_done` in case `dfu_target_write` failed.

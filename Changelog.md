@@ -33,6 +33,7 @@ This page contains a log of changes that have been merged into the master branch
  * Added support for the MQTT username/password.
  * Added status read of TCP Proxy server/client when it's not started/connected yet.
  * Added support for partial receiving of RX data (in TCP/IP proxy).
+ * Added AT command to change UART baud rate.
 
 ## `zboss` stack
  * Updated to version v3.3.2-alpha+5

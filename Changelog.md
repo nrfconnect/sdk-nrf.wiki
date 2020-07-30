@@ -28,6 +28,7 @@ This page contains a log of changes that have been merged into the master branch
  * Added missing call to `dfu_target_done` in case `dfu_target_write` failed.
 
 ## (new) OpenThread `ncp` sample
+ * Extend the sample with vendor hooks exemplary implementation.
 
 ## `serial_lte_modem` application
  * Added support for the MQTT username/password.

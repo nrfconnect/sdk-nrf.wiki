@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) precompiled `openthread` libraries
+ * Added an option to link the samples with precompiled OpenThread libraries, to facilitate certification process of the end-product.
+
 ## `lte_lc` library
  * Parse PSM configuration only when the device is registered to a network to avoid confusing error messages.
 

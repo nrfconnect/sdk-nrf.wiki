@@ -19,6 +19,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `openthread/coap_client` sample
  * Switched to RNG peripheral as an entropy source.
+ * Optimized power in SED mode.
 
 ## `openthread/coap_server` sample
  * Switched to RNG peripheral as an entropy source.

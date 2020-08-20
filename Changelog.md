@@ -21,6 +21,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `openthread/cli` sample
  * Switched to RNG peripheral as an entropy source.
+ * Added support for Thread Certification Test harness.
 
 ## `openthread/coap_client` sample
  * Switched to RNG peripheral as an entropy source.

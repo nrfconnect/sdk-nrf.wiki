@@ -10,6 +10,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `gps` driver
  * Updated the frequency range of the external GPS amplifier.
+ * Added an option to give GPS prioritized radio access.
 
 ## (new) `aws_iot` sample
  * The sample shows the communication of an nRF9160-based device with the AWS IoT message broker over MQTT.

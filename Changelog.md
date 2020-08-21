@@ -25,13 +25,16 @@ This page contains a log of changes that have been merged into the master branch
 ## `openthread/cli` sample
  * Switched to RNG peripheral as an entropy source.
  * Added support for Thread Certification Test harness.
+ * Added HW cryptography acceleration support.
 
 ## `openthread/coap_client` sample
  * Switched to RNG peripheral as an entropy source.
  * Optimized power in SED mode.
+ * Added HW cryptography acceleration support.
 
 ## `openthread/coap_server` sample
  * Switched to RNG peripheral as an entropy source.
+ * Added HW cryptography acceleration support.
 
 ## `at_cmd` library
  * Reimplemented the library to enable asynchronous handling of commands and reduce memory usage.
@@ -42,6 +45,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## (new) OpenThread `ncp` sample
  * Extend the sample with vendor hooks exemplary implementation.
+ * Added HW cryptography acceleration support.
 
 ## `serial_lte_modem` application
  * Added support for the MQTT username/password.

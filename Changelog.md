@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `lwm2m_carrier` library
+ * Disable NB-IoT fallback when the library is used. The library is only certified for the LTE-M LTE mode.
+
 ## `gps` sample
  * Allow to disable coex0 pin when using external antenna to lower noise from the LNA.
 

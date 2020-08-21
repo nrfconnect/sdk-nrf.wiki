@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `gps` sample
+ * Allow to disable coex0 pin when using external antenna to lower noise from the LNA.
+
 ## (new) precompiled `openthread` libraries
  * Added an option to link the samples with precompiled OpenThread libraries, to facilitate certification process of the end-product.
  * Reworked system mode handling as follows:

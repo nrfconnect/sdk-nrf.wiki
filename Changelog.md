@@ -66,6 +66,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `asset_tracker` application
  * Added handling of sensor channel GET commands received from nRF Cloud.
+ * Added event handler for LTE link controller events.
 
 ## `bsdlib`
  * Added offloading support for `SO_SNDTIMEO` option.

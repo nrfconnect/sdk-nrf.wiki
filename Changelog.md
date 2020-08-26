@@ -2,6 +2,18 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## new `download_client` sample
+ * Added sample that shows how to download files over the internet from HTTP(S) and CoAP(S) servers.
+
+## `download_client`
+ * Added CoAP block-wise transfer support, enabled via `CONFIG_COAP`.
+ * _connect() and _start() now to parse complete URLs, with port and schema.
+ * Removed `port` field in `download_client_config`; the port number can now be passed together with the URL.
+ * Removed `DOWNLOAD_CLIENT_TLS`, the choice of HTTP or HTTPS / CoAP or CoAPS is determined by the schema or the Asecurity tag, if the schema is missing.
+ * No longer uses HTTP partial content requests when using HTTP, improving bandwidth.
+ * Parsing of HTTP header fields is now case-insensitive.
+ * Added Shell support.
+
 ## `lwm2m_carrier` library
  * Disable NB-IoT fallback when the library is used. The library is only certified for the LTE-M LTE mode.
 

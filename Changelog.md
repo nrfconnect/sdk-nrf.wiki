@@ -2,6 +2,12 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `date_time` library
+ * API changes:
+   * `date_time_set` now returns an error code.
+   * `date_time_update` became `date_time_update_async` and now retruns an error code.
+ * Added functions to clear current time: `date_time_clear` and `date_time_timestamp_clear`.
+
 ## `connectivity_bridge` application:
  * Automatically re-enable UART RX upon errors.
 

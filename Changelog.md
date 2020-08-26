@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `connectivity_bridge` application:
+ * Automatically re-enable UART RX upon errors.
+
 ## new `download_client` sample
  * Added sample to show download files over the internet from HTTP(S) and CoAP(S) servers.
 

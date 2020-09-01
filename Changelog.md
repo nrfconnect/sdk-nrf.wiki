@@ -2,6 +2,8 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) `udp` sample for nRF91
+
 ## `date_time` library
  * API changes:
    * `date_time_set` now returns an error code.
@@ -39,6 +41,7 @@ This page contains a log of changes that have been merged into the master branch
 ## `lte_lc` library
  * Parse PSM configuration only when the device is registered to a network to avoid confusing error messages.
  * Added API for setting eDRX Paging Time Window (PTW).
+ * Added support for Release Assistance Indication (RAI).
 
 ## `gps` driver
  * Updated the frequency range of the external GPS amplifier.

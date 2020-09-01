@@ -24,6 +24,7 @@ This page contains a log of changes that have been merged into the master branch
  * No longer uses HTTP partial content requests when using HTTP, improving bandwidth.
  * Parsing of HTTP header fields is now case-insensitive.
  * Added Shell support.
+ * Added `fragment_size` parameter to fota_download_start(), to allow to specify download fragment size at runtime.
 
 ## `lwm2m_carrier` library
  * Disable NB-IoT fallback when the library is used. The library is only certified for the LTE-M LTE mode.

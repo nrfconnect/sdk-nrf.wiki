@@ -46,6 +46,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## (new) `aws_iot` sample
  * The sample shows the communication of an nRF9160-based device with the AWS IoT message broker over MQTT.
+ * Added `qemu_x86` support.
 
 ## `openthread/cli` sample
  * Switched to RNG peripheral as an entropy source.

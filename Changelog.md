@@ -98,7 +98,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `bsdlib`
  * Added offloading support for `SO_SNDTIMEO` option.
- * Updated bsdlib to version 0.7.8.
+ * Updated bsdlib to version 0.7.9.
  * Added offloading support for the following options: `SO_SILENCE_ALL`, `SO_IP_ECHO_REPLY`, `SO_IPV6_ECHO_REPLY`, `SO_REUSEADDR`.
  * Added `bsdlib_shutdown_wait()` function. Reworked bsdlib-dependent modules to recognize when bsdlib is down, and use this function to wait till it's reinitialized.
 

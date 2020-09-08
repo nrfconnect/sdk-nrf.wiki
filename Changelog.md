@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `bl_boot` library
+ * Clear SPLIM registers before booting image.
+
 ## (new) `udp` sample for nRF91
 
 ## `date_time` library

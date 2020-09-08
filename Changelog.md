@@ -79,6 +79,7 @@ This page contains a log of changes that have been merged into the master branch
 ## (new) OpenThread `ncp` sample
  * Extend the sample with vendor hooks exemplary implementation.
  * Added HW cryptography acceleration support.
+ * Added support for Spinel logging as a default logger backend.
 
 ## `serial_lte_modem` application
  * Added support for the MQTT username/password.

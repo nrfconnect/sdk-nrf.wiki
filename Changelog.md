@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) `lpuart` sample (low power UART)
+
+## (new) `lpuart` driver (low power UART)
+
 ## `bl_boot` library
  * Clear SPLIM registers before booting image.
 

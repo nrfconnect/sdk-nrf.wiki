@@ -115,6 +115,7 @@ This page contains a log of changes that have been merged into the master branch
  * Added event handler for LTE link controller events.
  * Detect when there is no sim card in the slot.
  * Added support for Bosch BSEC library 1.4.8.0. This breaks compatibility with older versions of the library.
+ * Added timestamp for sensor/cloud data.
 
 ## `bsdlib`
  * Added offloading support for `SO_SNDTIMEO` option.

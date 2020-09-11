@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) `agps` library
+ * Added a common A-GPS interface.
+
 ## `coap_utils` library
  * Add optional `addr` paremeter to `coap_init()` function, for socket binding.
 

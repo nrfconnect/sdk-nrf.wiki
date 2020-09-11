@@ -2,6 +2,14 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) IoT Azure samples
+ * `azure_fota` sample
+ * `azure_iot_hub` sample
+
+## (new) IoT Azure libraries
+ * `azure_fota` for FOTA using Azure services.
+ * `azure_iot_hub` for Azure IoT Hub communication.
+
 ## (new) `lpuart` sample (low power UART)
 
 ## (new) `lpuart` driver (low power UART)

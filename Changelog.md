@@ -116,6 +116,7 @@ This page contains a log of changes that have been merged into the master branch
  * Detect when there is no sim card in the slot.
  * Added support for Bosch BSEC library 1.4.8.0. This breaks compatibility with older versions of the library.
  * Added timestamp for sensor/cloud data.
+ * Added `UI_LED_PWM_FREQUENCY` option, to set LED PWM frequency.
 
 ## `bsdlib`
  * Added offloading support for `SO_SNDTIMEO` option.

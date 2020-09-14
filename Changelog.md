@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `mqtt_simple` sample
+ * Added TLS support to the sample.
+
 ## (new) `agps` library
  * Added a common A-GPS interface.
 

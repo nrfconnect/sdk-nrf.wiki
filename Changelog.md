@@ -87,6 +87,7 @@ This page contains a log of changes that have been merged into the master branch
  * Switched to RNG peripheral as an entropy source.
  * Optimized power in SED mode.
  * Added HW cryptography acceleration support.
+ * Added multiprotocol support.
 
 ## `openthread/coap_server` sample
  * Switched to RNG peripheral as an entropy source.

@@ -119,6 +119,7 @@ This page contains a log of changes that have been merged into the master branch
  * Ported CLI component to NCS.
  * Ported additional ZDO commands to the CLI component.
  * Moved FOTA update code to a separate Zigbee library.
+ * Added support for LEDs and buttons in the osif layer.
 
 ## `asset_tracker` application
  * Added handling of sensor channel GET commands received from nRF Cloud.

@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## `zigbee/light_switch` sample
+ * Added multiprotocol support (BLE NUS) to the sample.
+
 ## `mqtt_simple` sample
  * Added TLS support to the sample.
 

@@ -86,16 +86,19 @@ This page contains a log of changes that have been merged into the master branch
  * Switched to RNG peripheral as an entropy source.
  * Added support for Thread Certification Test harness.
  * Added HW cryptography acceleration support.
+ * Enabled UART HW flow control by default.
 
 ## `openthread/coap_client` sample
  * Switched to RNG peripheral as an entropy source.
  * Optimized power in SED mode.
  * Added HW cryptography acceleration support.
  * Added multiprotocol support.
+ * Enabled UART HW flow control by default.
 
 ## `openthread/coap_server` sample
  * Switched to RNG peripheral as an entropy source.
  * Added HW cryptography acceleration support.
+ * Enabled UART HW flow control by default.
 
 ## `at_cmd` library
  * Reimplemented the library to enable asynchronous handling of commands and reduce memory usage.
@@ -104,10 +107,11 @@ This page contains a log of changes that have been merged into the master branch
 ## `fota_download` library
  * Added missing call to `dfu_target_done` in case `dfu_target_write` failed.
 
-## (new) OpenThread `ncp` sample
+## (new) `openthread/ncp` sample
  * Extend the sample with vendor hooks exemplary implementation.
  * Added HW cryptography acceleration support.
  * Added support for Spinel logging as a default logger backend.
+ * Enabled UART HW flow control by default.
 
 ## `serial_lte_modem` application
  * Added support for the MQTT username/password.

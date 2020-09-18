@@ -68,16 +68,16 @@ This page contains a log of changes that have been merged into the master branch
 
 ## (new) precompiled `openthread` libraries
  * Added an option to link the samples with precompiled OpenThread libraries, to facilitate certification process of the end-product.
- * Reworked system mode handling as follows:
-   * Preferred mode and optionally fallback mode are set by Kconfig
-   * Current mode is the mode read from the device and is changed using lte_lc_system_mode_set().
-   * Target mode is the mode that is used when connecting to LTE network, ie when lte_lc_connect() / _async() is called. It's initialized to the configurable preferred system mode, and changed when lte_lc_systm_mode_set() is called, or when connection establishment using preferred mode is unsuccessful and times out.
 
 ## `lte_lc` library
  * Parse PSM configuration only when the device is registered to a network to avoid confusing error messages.
  * Added API for setting eDRX Paging Time Window (PTW).
  * Added support for Release Assistance Indication (RAI).
  * Added `lte_lc_deinit()` function to the API, to deinitialize LTE LC module.
+ * Reworked system mode handling as follows:
+   * Preferred mode and optionally fallback mode are set by Kconfig
+   * Current mode is the mode read from the device and is changed using lte_lc_system_mode_set().
+   * Target mode is the mode that is used when connecting to LTE network, ie when lte_lc_connect() / _async() is called. It's initialized to the configurable preferred system mode, and changed when lte_lc_systm_mode_set() is called, or when connection establishment using preferred mode is unsuccessful and times out.
 
 ## `gps` driver
  * Updated the frequency range of the external GPS amplifier.

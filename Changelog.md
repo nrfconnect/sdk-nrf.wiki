@@ -77,6 +77,7 @@ This page contains a log of changes that have been merged into the master branch
  * Parse PSM configuration only when the device is registered to a network to avoid confusing error messages.
  * Added API for setting eDRX Paging Time Window (PTW).
  * Added support for Release Assistance Indication (RAI).
+ * Added `lte_lc_deinit()` function to the API, to deinitialize LTE LC module.
 
 ## `gps` driver
  * Updated the frequency range of the external GPS amplifier.

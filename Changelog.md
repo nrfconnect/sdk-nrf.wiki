@@ -92,6 +92,7 @@ This page contains a log of changes that have been merged into the master branch
  * Added support for Thread Certification Test harness.
  * Added HW cryptography acceleration support.
  * Enabled UART HW flow control by default.
+ * Added overlay for Thread 1.2 support.
 
 ## `openthread/coap_client` sample
  * Switched to RNG peripheral as an entropy source.

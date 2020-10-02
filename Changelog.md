@@ -7,7 +7,8 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `nrf_cloud` library
  * Save a valid session flag to settings after all subscriptions have completed, so that persistent session is only used when the flag is valid.
- * Replace `CONFIG_CLOUD_PERSISTENT_SESSIONS` use with Zephyrs `CONFIG_MQTT_CLEAN_SESSION`
+ * Replace `CONFIG_CLOUD_PERSISTENT_SESSIONS` use with Zephyrs `CONFIG_MQTT_CLEAN_SESSION`.
+ * MQTT client ID prefix is now configurable.
 
 ## `zigbee/light_switch` sample
  * Added multiprotocol support (BLE NUS) to the sample.

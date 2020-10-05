@@ -140,6 +140,7 @@ This page contains a log of changes that have been merged into the master branch
  * Moved FOTA update code to a separate Zigbee library.
  * Added support for LEDs and buttons in the osif layer.
  * Disabled ZBOSS traces in default configuration.
+ * Switched from direct nRF 802.15.4 radio driver API calls to Zephyrs 802.15.4 generic radio driver API.
 
 ## `asset_tracker` application
  * Added handling of sensor channel GET commands received from nRF Cloud.

@@ -2,8 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
-## `nrf_cloud_agps` sample
+## `agps` sample
  * Added sending of service info after a successful connection to nRF Cloud has been made.
+ * The sample was renamed from `nrf_cloud_agps_sample` to `agps`.
 
 ## `nrf_cloud` library
  * Save a valid session flag to settings after all subscriptions have completed, so that persistent session is only used when the flag is valid.

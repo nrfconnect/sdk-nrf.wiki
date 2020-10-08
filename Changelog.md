@@ -133,7 +133,7 @@ This page contains a log of changes that have been merged into the master branch
  * Added data mode support for TCP/UDP proxy client/server.
 
 ## `zboss` stack
- * Updated to version v3_3_0_3+09_10_2020 
+ * Updated to version v3_3_0_4+10_06_2020 
  * Added a binary serial interface for ZBOSS. This interface may be used for more efficient stack-level logging as well as running the interactive console, required by certification firmware.
  * Added script to generate Zigbee OTA package.
  * Ported CLI component to NCS.

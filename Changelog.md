@@ -2,6 +2,9 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## boards:
+ * all downstream boards enable hardware stack overflow by default
+
 ## (new) `alexa_gadgets` service and sample
  * Added Alexa Gadgets Bluetooth Service (services/gadgets).
  * Added Alexa Gadgets Bluetooth sample that supports all Alexa Gadget Interfaces (samples/bluetooth/gadgets).

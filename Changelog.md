@@ -2,6 +2,10 @@ This page contains a log of changes that have been merged into the master branch
 
 # `master` branch
 
+## (new) `alexa_gadgets` service and sample
+ * Added Alexa Gadgets Bluetooth Service (services/gadgets).
+ * Added Alexa Gadgets Bluetooth sample that supports all Alexa Gadget Interfaces (samples/bluetooth/gadgets).
+
 ## `agps` sample
  * Added sending of service info after a successful connection to nRF Cloud has been made.
  * The sample was renamed from `nrf_cloud_agps_sample` to `agps`.

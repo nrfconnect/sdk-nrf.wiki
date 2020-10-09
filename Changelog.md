@@ -118,6 +118,7 @@ This page contains a log of changes that have been merged into the master branch
 
 ## `fota_download` library
  * Added missing call to `dfu_target_done` in case `dfu_target_write` failed.
+ * Added error cause information to the `FOTA_DOWNLOAD_EVT_ERROR` event.
 
 ## (new) `openthread/ncp` sample
  * Extend the sample with vendor hooks exemplary implementation.

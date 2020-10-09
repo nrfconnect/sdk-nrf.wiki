@@ -137,6 +137,7 @@ This page contains a log of changes that have been merged into the master branch
  * Added support for partial receiving of RX data (in TCP/IP proxy).
  * Added AT command to change UART baud rate.
  * Added data mode support for TCP/UDP proxy client/server.
+ * Added support for the HTTP client service.
 
 ## `zboss` stack
  * Updated to version v3_3_0_4+10_06_2020 

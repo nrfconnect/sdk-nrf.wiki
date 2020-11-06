@@ -1,6 +1,6 @@
 This page used to contain a log of changes that have been merged into the master branch since the last release, in reverse chronological order (latest changes first).
 
-Since nRF Connect SDK v1.4.0, this page is not in active use anymore.
+Since nRF Connect SDK v1.4.0, this page is not in active use.
 Changes to master are now logged in the [nRF Connect SDK documentation website](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/releases/release-notes-latest.html).
 
 # `master` branch

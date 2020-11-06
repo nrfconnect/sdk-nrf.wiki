@@ -1,6 +1,6 @@
-This page lists issues that were discovered for nRF Connect SDK releases.
-Also see the [release notes](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/release_notes.html) for the respective release.
+This page used to list issues that were discovered for nRF Connect SDK releases.
 
-# Known issues for nRF Connect SDK v1.3.1
+Since nRF Connect SDK v1.4.0, this page is not in active use.
+Known issues are now listed on a [known issues page](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/known_issues.html) on the nRF Connect SDK documentation website,
+alongside the [release notes](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/release_notes.html).
 
-* For nRF9160 DK v0.15.0, you must set the ``CONFIG_NRF9160_GPS_COEX0_STRING`` option to ``AT%XCOEX0`` when building the preprogrammed Asset Tracker to achieve the best external antenna performance.
